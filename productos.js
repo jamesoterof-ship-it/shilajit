@@ -2193,7 +2193,7 @@ window.PRODUCTOS = [
    cuanto se repiten (la de cuando llega es de lejos la mas frecuente). */
 window.PREGUNTAS = [
   { q: '¿Cuándo me llega?', a: 'En Santiago llega en 2 a 3 días hábiles y en regiones entre 2 y 4 días hábiles. Apenas se despacha te mandamos el número de guía por WhatsApp para que lo sigas.' },
-  { q: '¿Tiene garantía?', a: 'Sí. Tienes 30 días desde que lo recibes para pedir la devolución si no quedas conforme. Revisa la Política de Reembolso.' },
+  { q: '¿Tiene garantía?', a: 'Sí. Si llega dañado, con defecto de fábrica o distinto a lo descrito en la página, te lo cambiamos o te devolvemos el dinero. Avísanos dentro de las 48 horas siguientes a la entrega, con una foto. Revisa la Política de Garantía y Devoluciones.' },
   { q: '¿Cómo pago?', a: 'Pagas en efectivo cuando recibes el producto, en tu propia dirección. No pagas nada por adelantado ni dejas datos de tarjeta.' },
   { q: '¿Llegan a mi comuna?', a: 'Despachamos a todo Chile, a todas las regiones y comunas. Si tu comuna es de zona lejana puede demorar un poco más.' },
   { q: '¿Puedo revisarlo antes de pagar?', a: 'Sí. Recibes el paquete, lo revisas y recién ahí pagas.' },

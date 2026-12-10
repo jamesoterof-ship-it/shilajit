@@ -119,7 +119,7 @@
       [ic('<path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/>'), 'Frasco sellado', 'Llega con sello de seguridad de fábrica.'],
       [ic('<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/>'), 'Pagas al recibir', 'O con tarjeta y ahorras 10 %.'],
       [ic('<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/>'), 'Envío gratis', 'A todo Chile, en 2 a 4 días hábiles.'],
-      [ic('<path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4h4"/>'), '30 días de garantía', 'Si no quedas conforme, lo devuelves.'],
+      [ic('<path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4h4"/>'), 'Garantía del producto', 'Si llega dañado o distinto a lo descrito, lo cambiamos.'],
     ];
     var s = document.createElement('section'); s.className = 'nz-bloque nz-b0';
     s.setAttribute('aria-label', 'Por qué comprar con confianza');

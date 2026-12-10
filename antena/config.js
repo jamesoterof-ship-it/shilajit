@@ -104,9 +104,9 @@ window.CONFIG = {
   revSeed: 168,
 
   /* ---- Garantía ---- */
-  garDias: 30,
-  garTitle: "Garantía de satisfacción",
-  garText: "Si la antena no funciona en tu zona, te devolvemos tu dinero dentro de los primeros 30 días. Sin preguntas.",
+  garDias: 48,
+  garTitle: "Garantía del producto",
+  garText: "Si tu pedido llega dañado, con defecto de fábrica o no es lo que describe esta página, lo cambiamos o te devolvemos tu dinero. Avísanos dentro de las 48 horas siguientes a la entrega, con una foto.",
 
   /* ---- FAQ ---- */
   faq: [
