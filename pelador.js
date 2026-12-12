@@ -37,6 +37,12 @@
   function palabras(txt) {
     return txt.split(' ').map(function (w) { return '<span class="pl-w"><span>' + esc(w) + '</span></span>'; }).join(' ');
   }
+  /* titular del héroe letra por letra (James 12-12: "más efecto a las letras del héroe") */
+  function letras(txt) {
+    return '<span aria-hidden="true">' + txt.split(' ').map(function (w) {
+      return '<span class="pl-pal">' + w.split('').map(function (c) { return '<span class="pl-l">' + esc(c) + '</span>'; }).join('') + '</span>';
+    }).join(' ') + '</span>';
+  }
 
   var ICO = {
     efectivo: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/></svg>',
@@ -65,7 +71,7 @@
         '<div class="pl-intro__txt">' +
           (res ? '<a class="pl-nota" href="#resenas"><span class="pl-estr" aria-hidden="true">' + ICO.estrella + ICO.estrella + ICO.estrella + ICO.estrella + ICO.estrella + '</span>' +
             '<b>' + String(res.nota).replace('.', ',') + '</b>&nbsp;· ' + res.total + ' opiniones</a>' : '') +
-          '<h1 class="pl-h1" id="pl-h1">' + palabras('Pelador 3 en 1:') + '<br><span class="pl-h1__sub">' + palabras('pela, saca tiritas y destapa.') + '</span></h1>' +
+          '<h1 class="pl-h1" id="pl-h1" aria-label="Pelador 3 en 1: pela, saca tiritas y destapa.">' + letras('Pelador 3 en 1:') + '<br><span class="pl-h1__sub" aria-hidden="true">' + palabras('pela, saca tiritas y destapa.') + '</span></h1>' +
           '<ul class="pl-datos">' +
             '<li>' + ICO.efectivo + 'Pagas al recibir</li>' +
             '<li>' + ICO.camion + 'Envío gratis</li>' +
@@ -173,6 +179,15 @@
     var fuera = [].slice.call(cont.querySelectorAll('.vid-wrap, .arriba2'));
     var bA = cont.querySelector('#btnArriba'); if (bA && bA.closest('section') && !bA.closest('section').querySelector('#pedir')) fuera.push(bA.closest('section'));
     fuera.forEach(function (v) { v.style.display = 'none'; v.setAttribute('aria-hidden', 'true'); });
+    /* James 12-12: "yo añadiría también una imagen en la promoción" → la foto de los packs dentro de la caja,
+       entre el letrero y el precio. El resto de la caja no cambia. */
+    var pc = cont.querySelector('.promo-sec .promo-card');
+    if (pc && !pc.querySelector('.pl-promo-foto')) {
+      var ban = pc.querySelector('.promo-banner');
+      /* 2 packs = 4 peladores: 2 lisos y 2 con peine (la foto de todos los packs mostraba 12 y el grupo del medio 3+1) */
+      var foto = '<div class="pl-promo-foto"><img src="img/pel-promo4.webp?v=1" alt="2 packs: 4 peladores con mango de madera, 2 de hoja lisa y 2 con peine" loading="lazy" width="633" height="760"></div>';
+      if (ban) ban.insertAdjacentHTML('afterend', foto); else pc.insertAdjacentHTML('afterbegin', foto);
+    }
     document.body.classList.add('p-pelador');
     if (!document.querySelector('.pl-avance')) document.body.insertAdjacentHTML('beforeend', '<div class="pl-avance" aria-hidden="true"><i></i></div>');
     return true;
@@ -201,7 +216,12 @@
     /* héroe: el video entra girando apenas, el titular sube palabra por palabra, los datos en cascada */
     g.from('.pl-marco', { opacity: 0, scale: 0.9, rotate: -3, duration: 0.9, ease: 'expo.out' });
     g.from('.pl-sello', { scale: 0, rotate: -60, duration: 0.7, delay: 0.6, ease: 'back.out(2.2)' });
-    g.from('.pl-intro .pl-w > span', { yPercent: 115, duration: 0.7, stagger: 0.05, delay: 0.15, ease: 'power3.out' });
+    /* titular: cada letra cae girando en 3D, una tras otra; después una ola dorada la recorre cada pocos segundos */
+    g.from('.pl-intro .pl-l', { yPercent: -120, rotateX: -100, opacity: 0, duration: 0.8, stagger: 0.035, delay: 0.15, ease: 'back.out(1.8)', transformPerspective: 500 });
+    g.from('.pl-intro .pl-w > span', { yPercent: 115, duration: 0.7, stagger: 0.06, delay: 0.75, ease: 'power3.out' });
+    g.timeline({ repeat: -1, repeatDelay: 3.2, delay: 2.4 })
+      .to('.pl-intro .pl-l', { y: -10, color: '#A16207', duration: 0.22, stagger: 0.04, ease: 'power2.out' })
+      .to('.pl-intro .pl-l', { y: 0, color: '#FFFFFF', duration: 0.32, stagger: 0.04, ease: 'bounce.out' }, 0.22);
     g.from('.pl-nota, .pl-datos li, .pl-intro__btns .pl-btn', { opacity: 0, y: 18, duration: 0.5, stagger: 0.08, delay: 0.45, ease: 'power2.out' });
     /* el video se queda quieto mientras el texto sigue (profundidad) */
     if (window.innerWidth >= 900) {

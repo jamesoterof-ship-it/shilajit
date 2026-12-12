@@ -85,6 +85,40 @@ body.p-pelador {
   animation: pl-brillo 3.2s ease-in-out infinite 1.2s;
 }
 @keyframes pl-brillo { 0% { left: -60%; } 45%, 100% { left: 130%; } }
+
+/* ---------- James 12-12: "más efecto a las letras del héroe, a los botones que tengan movimiento y todo" ---------- */
+/* titular letra por letra */
+.p-pelador .pl-pal { display: inline-block; white-space: nowrap; }
+.p-pelador .pl-l { display: inline-block; will-change: transform; }
+/* segunda línea del titular: brillo dorado que la recorre */
+.p-pelador .pl-h1__sub .pl-w > span {
+  background: linear-gradient(100deg, #E8ECF0 0%, #E8ECF0 40%, #A16207 50%, #E8ECF0 60%, #E8ECF0 100%);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: pl-oro-pasa 4s linear infinite 1.6s;
+}
+@keyframes pl-oro-pasa { 0% { background-position: 100% 0; } 60%, 100% { background-position: 0 0; } }
+/* sello "2 por pack": se mueve solo */
+.p-pelador .pl-sello { animation: pl-balanceo 2.6s ease-in-out infinite 1.4s; }
+@keyframes pl-balanceo { 0%, 100% { transform: rotate(12deg) scale(1); } 50% { transform: rotate(-6deg) scale(1.08); } }
+/* botón principal: late */
+.p-pelador .pl-btn--brilla { animation: pl-latido 1.8s ease-in-out infinite 1.8s; }
+@keyframes pl-latido { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.045); } }
+/* botón "ver cómo funciona": la flecha rebota */
+.p-pelador .pl-btn--linea svg { animation: pl-baja 1.4s ease-in-out infinite; }
+@keyframes pl-baja { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+/* botones de la ficha: mismo color y forma de siempre, solo se les agrega movimiento (laten) */
+body.p-pelador #prod .cta:not(.rebota),
+body.p-pelador .btn-flota { animation: pl-latido 2.2s ease-in-out infinite; }
+body.p-pelador #prod .cta:not(.rebota):hover,
+body.p-pelador .btn-flota:hover { animation-play-state: paused; }
+
+/* foto de los packs dentro de la caja de la promoción (James 12-12) */
+.p-pelador .pl-promo-foto { overflow: hidden; max-width: 340px; margin: 14px auto 0; border-radius: 14px; }
+.p-pelador .pl-promo-foto img { display: block; width: 100%; height: auto; animation: pl-acerca 9s ease-in-out infinite alternate; }
+@keyframes pl-acerca { from { transform: scale(1); } to { transform: scale(1.08); } }
 .p-pelador .pl-btn:focus-visible,
 .p-pelador .pl-flecha:focus-visible,
 .p-pelador .pl-nota:focus-visible,
@@ -274,6 +308,9 @@ body.p-pelador {
 /* ---------- reducir movimiento: todo quieto y visible ---------- */
 @media (prefers-reduced-motion: reduce) {
   .p-pelador .pl-btn--brilla::after { animation: none; display: none; }
+  .p-pelador .pl-h1__sub .pl-w > span { animation: none; background: none; color: #E8ECF0; }
+  .p-pelador .pl-sello, .p-pelador .pl-btn--brilla, .p-pelador .pl-btn--linea svg,
+  body.p-pelador #prod .cta, body.p-pelador .btn-flota, .p-pelador .pl-promo-foto img { animation: none; }
   .p-pelador .pl-btn, .p-pelador .pl-hist, .p-pelador .pl-hist__foto img { transition: none; }
   .p-pelador .pl-hist:hover .pl-hist__foto img { transform: none; }
 }
