@@ -91,30 +91,25 @@
     { img: 'img/pel-mano.webp?v=1', alt: 'Los dos peladores en la palma de una mano, para ver el tamaño',
       rot: 'Tamaño real', tit: 'Miden unos 20 cm.', txt: 'Mango de madera y hoja de acero inoxidable. Vienen 2 en cada pack.', regla: true }
   ];
+  /* James 11-12: "nada de carrusel, haz una sección de varias fotos" → cuadrícula fija: 2 por fila en celular,
+     4 en computador, todas a la vista sin deslizar. */
   function recorrido() {
     var n = PANTALLAS.length;
-    return '<section class="pl-rec" id="pl-recorrido" aria-roledescription="carrusel" aria-label="Cómo funciona el pelador, en ' + n + ' pantallas">' +
+    return '<section class="pl-rec" id="pl-recorrido" aria-labelledby="pl-h2rec">' +
       '<div class="pl-rec__in">' +
-        '<h2 class="pl-rec__tit">' + palabras('Así funciona, en 4 pasos') + '</h2>' +
-        '<div class="pl-rec__barras" aria-hidden="true">' + PANTALLAS.map(function () { return '<i><b></b></i>'; }).join('') + '</div>' +
-        '<div class="pl-rec__pista" tabindex="0">' +
+        '<h2 class="pl-rec__tit" id="pl-h2rec">' + palabras('Así funciona, en 4 pasos') + '</h2>' +
+        '<div class="pl-rec__grid">' +
           PANTALLAS.map(function (s, i) {
-            return '<article class="pl-hist" aria-roledescription="pantalla" aria-label="' + (i + 1) + ' de ' + n + '">' +
+            return '<article class="pl-hist">' +
               '<div class="pl-hist__foto"><img src="' + s.img + '" alt="' + esc(s.alt) + '" loading="lazy" width="1000" height="1000">' +
-                '<span class="pl-hist__num">' + (i + 1) + '/' + n + '</span></div>' +
+                '<span class="pl-hist__num">' + (i + 1) + '</span></div>' +
               '<div class="pl-hist__txt">' +
-                '<span class="pl-hist__rot">' + esc(s.rot) + '</span>' +
                 '<h3 class="pl-h3">' + esc(s.tit) + '</h3>' +
                 '<p>' + esc(s.txt) + '</p>' +
-                (s.regla ? '<div class="pl-regla" aria-hidden="true"><i></i><span>0</span><span>10</span><span>20 cm</span></div>' : '') +
+                (s.regla ? '<div class="pl-regla" aria-hidden="true"><i></i><span>0</span><span>20 cm</span></div>' : '') +
               '</div>' +
             '</article>';
           }).join('') +
-        '</div>' +
-        '<div class="pl-rec__ctrl">' +
-          '<button type="button" class="pl-flecha" data-dir="-1" aria-label="Pantalla anterior">' + ICO.izq + '</button>' +
-          '<span class="pl-rec__ayuda">Desliza para seguir</span>' +
-          '<button type="button" class="pl-flecha" data-dir="1" aria-label="Pantalla siguiente">' + ICO.der + '</button>' +
         '</div>' +
       '</div>' +
     '</section>';
@@ -171,9 +166,15 @@
       document.head.appendChild(l);
     }
     arriba.insertAdjacentHTML('beforebegin', intro(p) + recorrido());
+    /* James 11-12: "cómo vas a poner un video de héroe y después lo repites de nuevo abajo" → el video de la
+       ficha es el mismo del héroe: se quita el de abajo. Es lo ÚNICO que se quita de la ficha. */
+    /* James 11-12: "para qué esta sección si ya tienes el héroe principal" (la galería con foto grande, nombre y
+       precio de la ficha) → se quita también, con su botón de abajo. Precios y pago siguen en promoción y formulario. */
+    var fuera = [].slice.call(cont.querySelectorAll('.vid-wrap, .arriba2'));
+    var bA = cont.querySelector('#btnArriba'); if (bA && bA.closest('section') && !bA.closest('section').querySelector('#pedir')) fuera.push(bA.closest('section'));
+    fuera.forEach(function (v) { v.style.display = 'none'; v.setAttribute('aria-hidden', 'true'); });
     document.body.classList.add('p-pelador');
     if (!document.querySelector('.pl-avance')) document.body.insertAdjacentHTML('beforeend', '<div class="pl-avance" aria-hidden="true"><i></i></div>');
-    historias(cont);
     return true;
   }
 
@@ -215,8 +216,8 @@
         ioRec.disconnect();
         if (rec.getBoundingClientRect().top < window.innerHeight * 0.7) return;
         g.from('.pl-rec__tit .pl-w > span', { yPercent: 115, duration: 0.6, stagger: 0.06, ease: 'power3.out' });
-        g.from('.pl-rec__barras i', { scaleX: 0, transformOrigin: 'left center', duration: 0.5, stagger: 0.08, clearProps: 'transform' });
-        g.from('.pl-hist', { opacity: 0, x: 70, duration: 0.7, stagger: 0.12, delay: 0.15, ease: 'power3.out', clearProps: 'opacity,transform' });
+        g.from('.pl-hist', { opacity: 0, y: 50, scale: 0.94, duration: 0.65, stagger: 0.12, delay: 0.15, ease: 'power3.out', clearProps: 'opacity,transform' });
+        g.from('.pl-regla i', { scaleX: 0, transformOrigin: 'left center', duration: 1.1, delay: 0.9, ease: 'power2.out', clearProps: 'transform' });
       }, { rootMargin: '0px 0px 12% 0px' });
       ioRec.observe(rec);
     }
