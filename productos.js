@@ -676,9 +676,17 @@ window.PRODUCTOS = [
        con el nombre que publica la tienda, texto tal cual. Sin fotos: las de esas reseñas muestran otros peladores.
        El resumen sale de las reseñas que se muestran (sin resenasResumen). NINGUNA escrita por nosotros. */
     resenasRotulo: 'Lo que dicen quienes ya pelan con pelador',
-    resenasFuente: 'Opiniones reales de compradores de peladores de cocina, tal como las escribieron.',
+    resenasFuente: 'Opiniones reales, tal como las escribieron: personas con este mismo pelador en TikTok (algunas en colaboración con TikTok Shop; la de Arianna, traducida del inglés) y compradores de peladores de cocina en Falabella.',
     resenasMas: 'Más opiniones de quienes ya lo usan',
     resenasReales: [
+      /* 12-12 · James: "mínimo 5 imágenes de reseñas". Las 5 con foto: personas REALES con ESTE MISMO pelador en TikTok (nombre de
+         la cuenta + @), texto = lo que escribieron en su video (sin los #), foto = cuadro de SU video, sin letras encima.
+         Videos en Downloads/Pelador imagenes IA/videos_tiktok. Los videos hechos con IA quedaron fuera. */
+      { nombre: 'Yessenia', comuna: 'TikTok @yesseniaduarte86', fecha: '14 may 2026', estrellas: 5, foto: 'img/resenas-pelador/rtk1.webp?v=1', texto: "Pelador multifuncional perfecto para cortar y preparar verduras más rápido y fácil en casa 🥒✨" },
+      { nombre: 'Consuelo', comuna: 'TikTok @consuelomaldonado._', fecha: '7 feb 2026', estrellas: 5, foto: 'img/resenas-pelador/rtk2.webp?v=1', texto: "Pelador de frutas y verduras 2 en 1 con mango de madera" },
+      { nombre: 'Familia Martínez', comuna: 'TikTok @lafamiliamartinezc', fecha: '27 jul 2026', estrellas: 5, foto: 'img/resenas-pelador/rtk3.webp?v=1', texto: "Pelador de verduras, multifuncional de acero inoxidable y mango de madera🫶" },
+      { nombre: 'Arianna', comuna: 'TikTok @arianna9256', fecha: '31 mar 2026', estrellas: 5, foto: 'img/resenas-pelador/rtk4.webp?v=1', texto: "¡Todo hogar necesita este pelador multifuncional! Pela y abre botellas de una vez: rápido, sin esfuerzo y seguro (no más manos raspadas). Además trae abrebotellas incorporado. ¡Lo mejor de la cocina!" },
+      { nombre: 'Almiz', comuna: 'TikTok @almizflores', fecha: '4 ago 2026', estrellas: 5, foto: 'img/resenas-pelador/rtk5.webp?v=1', texto: "Pelador con mango de madera pack de 2 piezas 🥔🥕" },
       /* 12-12 · James: reseñas SIEMPRE con su nombre. Reales de Falabella CL/CO/PE (Bazaarvoice) de peladores de cocina, con el nombre que puso cada comprador; textos tal cual. Las de AliExpress (sin nombre) salieron. Script: _kn_scratch/pelador_fal/ */
       { nombre: 'Abigail', comuna: '', fecha: '', estrellas: 5, texto: "Cumple bien su función, buena relación calidad precio y sí lo recomendaría." },
       { nombre: 'Maribel', comuna: '', fecha: '', estrellas: 5, texto: "Útil, práctico y fácil de usar para quienes no somos amigas de la cocina." },
@@ -754,7 +762,7 @@ window.PRODUCTOS = [
     categoria: 'Hogar',
     foto: 'img/prod-pelador.webp?v=1',
     fotos: ['img/prod-pelador.webp?v=1', 'img/pel-mano.webp?v=1', 'img/pel-detalle.webp?v=1', 'img/prod-pelador-2.webp?v=1', 'img/prod-pelador-3.webp?v=1'],
-    fotosResenas: ['img/resenas-pelador/rpe1.webp?v=1', 'img/resenas-pelador/rpe2.webp?v=1', 'img/resenas-pelador/rpe3.webp?v=1', 'img/resenas-pelador/rpe4.webp?v=1', 'img/resenas-pelador/rpe5.webp?v=1'],
+    fotosResenas: ['img/resenas-pelador/rtk1.webp?v=1', 'img/resenas-pelador/rtk2.webp?v=1', 'img/resenas-pelador/rtk3.webp?v=1', 'img/resenas-pelador/rtk4.webp?v=1', 'img/resenas-pelador/rtk5.webp?v=1'],
     acento: '#1E3A5F',   /* azul de la paleta de la skill (corrida #241, Inclusive Design), aprobado por James 11-12 */
     desc: 'Un pack de 2 peladores con mango de madera y hoja de acero inoxidable: uno de hoja lisa para pelar papas, zanahorias y manzanas con la cáscara finita, y uno con peine para sacar tiritas de pepino, zanahoria o repollo para la ensalada.\n\nLos dos traen abrebotellas en la hoja. Miden unos 20 cm y se agarran con toda la mano.\n\nPagas en efectivo cuando te llega, y el envío es gratis.',
     puntos: [
