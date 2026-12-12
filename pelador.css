@@ -87,29 +87,25 @@ body.p-pelador {
 }
 
 /* ---------- 1 · pantalla completa con el video ---------- */
+/* James 11-12: "el héroe está tapando todo el producto, las letras, todo" → el video va limpio arriba
+   (el pelador y la fruta están en la mitad de abajo del cuadro) y las letras van debajo, sin taparlo. */
 .p-pelador .pl-intro {
   position: relative;
-  min-height: calc(100svh - 52px);
-  min-height: max(600px, calc(100svh - 52px));
-  display: flex;
-  align-items: flex-end;
+  display: block;
   overflow: hidden;
   background: var(--pl-piedra);
   color: var(--pl-blanco);
 }
 .p-pelador .pl-intro__vid {
-  position: absolute;
-  inset: 0;
+  display: block;
   width: 100%;
-  height: 100%;
+  height: min(68svh, 600px);
   object-fit: cover;
+  object-position: 50% 72%;
+  background: var(--pl-piedra);
 }
-.p-pelador .pl-intro__velo {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(28, 25, 23, .15) 0%, rgba(28, 25, 23, .25) 35%, rgba(28, 25, 23, .92) 68%, var(--pl-piedra) 100%);
-}
-.p-pelador .pl-intro__txt { position: relative; width: 100%; padding: 0 18px 26px; }
+.p-pelador .pl-intro__velo { display: none; }
+.p-pelador .pl-intro__txt { position: relative; width: 100%; padding: 16px 18px 26px; }
 .p-pelador .pl-nota {
   display: inline-flex;
   align-items: center;
