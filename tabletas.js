@@ -212,17 +212,17 @@
       var a = (k / 30) * Math.PI * 2 - Math.PI / 2, r1 = k % 5 ? 86 : 80, r2 = 94;
       marcas += '<line x1="' + (110 + r1 * Math.cos(a)).toFixed(1) + '" y1="' + (110 + r1 * Math.sin(a)).toFixed(1) + '" x2="' + (110 + r2 * Math.cos(a)).toFixed(1) + '" y2="' + (110 + r2 * Math.sin(a)).toFixed(1) + '"' + (k % 5 ? '' : ' class="larga"') + '/>';
     }
-    g.innerHTML = '<svg viewBox="0 0 220 220" role="img" aria-label="Garantía del producto">'
+    g.innerHTML = '<svg viewBox="0 0 220 220" role="img" aria-label="Garantía de 30 días">'
       + '<circle cx="110" cy="110" r="104" class="aro"/>'
       + '<g class="marcas">' + marcas + '</g>'
       + '<circle cx="110" cy="110" r="66" class="perilla"/>'
       + '<circle cx="110" cy="110" r="66" class="brillo"/>'
       + '<rect x="106" y="48" width="8" height="22" rx="4" class="aguja"/>'
-      + '<text x="110" y="116" text-anchor="middle" class="num">48</text>'
-      + '<text x="110" y="137" text-anchor="middle" class="dias">HORAS</text>'
+      + '<text x="110" y="116" text-anchor="middle" class="num">30</text>'
+      + '<text x="110" y="137" text-anchor="middle" class="dias">DÍAS</text>'
       + '</svg>';
     var s = prod.querySelector('.gar-sec');
-    if (s && !s.querySelector('.eyebrow')) s.insertAdjacentHTML('afterbegin', '<span class="eyebrow">Garantía del producto</span>');
+    if (s && !s.querySelector('.eyebrow')) s.insertAdjacentHTML('afterbegin', '<span class="eyebrow">Garantía de 30 días</span>');
   }
 
   function cambio(prod) {
