@@ -661,6 +661,136 @@ window.PRODUCTOS = [
     popular: 1,
   },
   {
+    /* PELADOR MULTIUSO 3 EN 1 (pack x2) · Dropi 200489 (Meibo.cl) · 11-12-2026.
+       Escalera aprobada por James 11-12 ("dale"): 1 pack 19.990 · 2 packs 27.990 · 3 packs 34.990, bajo ANVI 20.990 (el más
+       barato de la Biblioteca de Meta, mismo pack de 2) y SmartShip/Trendo/Mcsell/Gonice/Valkyria 22.990. Tachado = +30 %
+       (regla del organizador), redondeado a la centena. Cada pack trae 2 peladores: uno con peine para tiritas (mango claro)
+       y uno de hoja lisa (mango oscuro), los dos con abrebotellas. Largo ~20 cm (video del proveedor con huincha).
+       🔴 NO se dice peso, ni "apto lavavajillas", ni marca del acero: no está confirmado.
+       Textos con la voz de los clientes de Chile (_kn_scratch/voz_cliente_chile.md): pago al recibir en efectivo,
+       días hábiles, la cuenta de cada pack hecha, medida en cm. Diseño (pelador.css/.js): skill ui-ux-pro-max corrida #241,
+       aprobada por James 11-12 ("ok"). */
+    id: 'pelador', unidad: 'pack', promo: 2, promoAntesDelPack: true,
+    /* Reseñas REALES de compradores de este mismo pelador de madera en AliExpress (publicaciones 1005012177056525 y
+       1005011943052125), leídas el 11-12-2026: 327 opiniones, media 4,87 (293 de 5 y 26 de 4 estrellas). Texto tal cual
+       (traducción de la propia tienda), sin emojis. Fuera: las de otras variantes (plástico), quejas y las que hablan del
+       correo de otro país. Las 5 con foto se eligieron mirando la foto (el pelador de madera). NINGUNA escrita por nosotros. */
+    resenasResumen: { total: 319, nota: 4.9, rotulo: 'opiniones de 4 y 5 estrellas', barras: { 5: 293, 4: 26 } },
+    resenasReales: [
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, foto: 'img/resenas-pelador/rpe1.webp?v=1', texto: "Es práctico para pelar patatas, pepinos e incluso frutas como manzanas y naranjas." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, foto: 'img/resenas-pelador/rpe2.webp?v=1', texto: "Cumple con lo que promete. Buena relación calidad-precio." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, foto: 'img/resenas-pelador/rpe3.webp?v=1', texto: "Llegó en perfectas condiciones, una semana antes de lo previsto para una compra por primera vez, ¡excelente!" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, foto: 'img/resenas-pelador/rpe4.webp?v=1', texto: "Todo muy bien y rápido el pedido llegó bien gracias al vendedor por estar bien empaquetado" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, foto: 'img/resenas-pelador/rpe5.webp?v=1', texto: "Bonito y nítido" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "el set de peladores para las verduras son increíblemente fantásticos me encantaron la hoja de acero son firmes, los mangos son firmes, cómodos para trabajarlos.. hermosos los recomiendo...." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "muy bueno el set lo recomiendo para pelar de todo es excelente muy recomendable muchas estrellas" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Este pelador funciona de maravilla. Me ahorra muchísimo tiempo, y a mi hija también le encanta. ¡Un producto excelente y con un envío rápido! Estoy muy satisfecho con mi compra." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "La cuchilla se mantiene firme, corta con facilidad y pela la piel de manera eficiente. La relación calidad-precio es excelente." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Toman un poco de tiempo para acostumbrarse en comparación con un pelador estándar, pero una vez que los tienes, funcionan muy bien." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "La cuchilla es extremadamente afilada y pela con suavidad y sin esfuerzo." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Pela verduras y frutas muy bien." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Perfecto para la cocina diaria, fácil de limpiar." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Súper conveniente para cocinar." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Muy afilado, fácil de manejar" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Es agradable y ligero, muy afilado." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Muy bien construido, ergonómico y afilado." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "La descripcion es muy correcta, muy buen aspecto y corta de maravilla" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Muy bueno para cortar verduras" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Afilado, funciona perfectamente. Entrega rápida." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Corta muy bien y es muy delgado." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Cortador sólido y de buena calidad" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Práctico y muy afilado. Excelente." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Es muy práctico pelar la fruta." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "La hoja es afilada y de buena calidad." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Es de buen tamaño y muy afilado, muy bonito, gracias." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Pelador excepcional. Construcción robusta con una hoja afilada." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Todo bien muy bueno el pelador lo recomendaré a mis amigas" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Excelente, un pelador de muy buena calidad, gracias al vendedor." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Pelador de buena calidad" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Muy bueno y muy bien afilado" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "El artículo es mucho más grande de lo que esperaba, un corte fantástico, estoy encantado con esta compra, sin mencionar el precio que pagué. Puedes comprar sin temor a equivocarte, lo recomiendo altamente." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Este producto es muy bueno, me encantó y lo recomiendo a otros para que lo compren. Material excelente, realmente bueno y muy duradero. Me encanta." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Tal como se describe, es un producto de calidad por el precio, vale la pena comprarlo. ¡Lo recomiendo!" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Lo he usado por un tiempo, funciona muy bien, ¡lo recomiendo ampliamente!" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Lo recomiendo encarecidamente." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "muy buen material y excelente filo" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "El tamaño es perfecto, tiene muchas funciones, se adapta perfectamente a la mano, un producto de muy buena calidad." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Es un buen producto. Es ligero y se adapta bien a la mano." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Es na herramienta excelente y muy útil, estoy muy conforme con el pedido y llegó en un plazo breve.." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Muchas gracias... el producto es tal como se describe en las fotos... entrega muy rápida y bien empaquetado... recomiendo a este vendedor y le doy una calificación de 5 estrellas." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Un equipo excelente, gran relación calidad-precio, entrega muy rápida. Estoy muy satisfecho con mi compra. ¡Gracias!" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Todo excelente, entrega rápida, recomiendo al vendedor" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Mi esposa está muy contenta, la facilidad de uso y la excelente calidad de los materiales son excepcionales, gracias." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Se ve bien y es de buena calidad." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Un artículo maravilloso que será muy útil en el hogar." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "¡Todo llegó perfectamente! Tal como en la foto, muy bien." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Todo llegó perfectamente, cinco estrellas para el vendedor." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Gracias al vendedor, a mi hija le gustó el producto, ahora mi esposa también quiere uno. el mismo producto" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "¡Producto excelente y entrega rápida y cuidadosa! ¡Felicidades a todo el equipo!" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Justo como está en la imágen. Llegó antes de lo esperado" },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Coincide con la descripción. Excelente calidad y excelente precio." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Excelente producto, vendedor atento, llegó dentro del plazo esperado. Lo recomiendo." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Operación fluida, la entrega llegó antes de lo previsto." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Lo había comprado con anterioridad y me gusto, así que se vuelve a comprar." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Entrega rápida y eficiente, excelente precio y calidad, gracias." },
+      { nombre: 'Cliente', comuna: '', fecha: '', estrellas: 5, texto: "Compré un buen producto a un precio bajo." },
+    ],
+    /* video REAL: TikTok @yesseniaduarte86 (7639815592781860110), una clienta pelando una manzana con el MISMO pelador
+       de mango oscuro. Recortado del segundo 3 al 17 (sin el texto del inicio), sin audio, sin marca de agua. */
+    video: 'img/pelador-ficha.mp4?v=1',
+    antesDespues: 'img/pel-ba.webp?v=1',
+    antesDespuesSub: 'La misma papa: a cuchillo se va media papa en la cáscara; con el pelador sale una cáscara finita. Imagen ilustrativa.',
+    medida: {
+      titulo: '¿De qué tamaño es?',
+      filas: [['20 cm', 'de largo, más o menos'], ['2', 'peladores en cada pack'], ['3 en 1', 'pela, hace tiritas y destapa']],
+      texto: 'Es del largo de un cuchillo de cocina chico y se agarra con toda la mano. El mango es de madera y la hoja de acero inoxidable.',
+      boton: 'Lo quiero, pago al recibir',
+    },
+    preguntas: [
+      { q: '¿Qué trae cada pack?', a: 'Cada pack trae 2 peladores: uno con peine para sacar tiritas (mango de madera clara) y uno de hoja lisa para pelar (mango de madera oscura). Los dos tienen abrebotellas.' },
+      { q: '¿Cuánto mide?', a: 'Mide unos 20 cm de largo, como un cuchillo de cocina chico. Se agarra con toda la mano.' },
+      { q: '¿Para qué verduras sirve?', a: 'Papas, zanahorias, pepinos, zapallo italiano, repollo, manzanas y peras. Con el de peine haces tiritas para la ensalada; con el liso pelas con la cáscara finita.' },
+      { q: '¿Corta mucho? ¿Hay que tener cuidado?', a: 'La hoja viene afilada, así que se usa como cualquier pelador: tirando hacia afuera y guardándolo lejos de los niños.' },
+    ],
+    formulaRotulo: 'Qué trae cada pack',
+    formulaTitulo: 'Dos peladores, tres trabajos.',
+    formulaSub: 'Uno para pelar, otro para las tiritas, y los dos destapan la bebida.',
+    formula: [
+      ['pluma', 'Pelador de hoja lisa', 'Saca la cáscara finita: no se te va media papa en la basura.'],
+      ['llave', 'Pelador con peine', 'Pasas por el pepino o la zanahoria y salen tiritas parejas para la ensalada.'],
+      ['escudo', 'Abrebotellas', 'Los dos traen el destapador en la hoja.'],
+      ['casa', 'Mango de madera', 'Se agarra firme, con toda la mano.'],
+    ],
+    comparaTitulo: '¿Por qué no seguir con el cuchillo?',
+    compara: [
+      'Con el cuchillo la cáscara sale gruesa y se bota parte de la papa; con el pelador sale finita.',
+      'Las tiritas para la ensalada salen parejas en segundos, sin estar picando.',
+      'Vienen 2 en cada pack: uno para pelar y otro para las tiritas, y los dos destapan.',
+    ],
+    nombre: 'Pelador Multiuso 3 en 1',
+    sub: 'Pela, saca tiritas y destapa. Pack de 2 peladores',
+    categoria: 'Hogar',
+    foto: 'img/prod-pelador.webp?v=1',
+    fotos: ['img/prod-pelador.webp?v=1', 'img/pel-mano.webp?v=1', 'img/pel-detalle.webp?v=1', 'img/prod-pelador-2.webp?v=1', 'img/prod-pelador-3.webp?v=1'],
+    fotosResenas: ['img/resenas-pelador/rpe1.webp?v=1', 'img/resenas-pelador/rpe2.webp?v=1', 'img/resenas-pelador/rpe3.webp?v=1', 'img/resenas-pelador/rpe4.webp?v=1', 'img/resenas-pelador/rpe5.webp?v=1'],
+    acento: '#1E3A5F',   /* azul de la paleta de la skill (corrida #241, Inclusive Design), aprobado por James 11-12 */
+    desc: 'Un pack de 2 peladores con mango de madera y hoja de acero inoxidable: uno de hoja lisa para pelar papas, zanahorias y manzanas con la cáscara finita, y uno con peine para sacar tiritas de pepino, zanahoria o repollo para la ensalada.\n\nLos dos traen abrebotellas en la hoja. Miden unos 20 cm y se agarran con toda la mano.\n\nPagas en efectivo cuando te llega, y el envío es gratis.',
+    puntos: [
+      'Pack de 2: uno liso para pelar y uno con peine para tiritas',
+      'Cáscara finita: no se bota media papa',
+      'Tiritas parejas para la ensalada',
+      'Abrebotellas en la hoja',
+      'Mango de madera, unos 20 cm de largo',
+    ],
+    packs: [
+      /* 11-12 James: 19.990 / 27.990 / 34.990. Tachado = +30 % (regla del organizador), redondeado a la centena */
+      { cant: 1, precio: 19990, antes: 26000, texto: '1 pack · 2 peladores' },
+      { cant: 2, precio: 27990, antes: 36400, texto: '2 packs · 4 peladores' },
+      { cant: 3, precio: 34990, antes: 45500, texto: '3 packs · 6 peladores' },
+    ],
+    popular: 1,
+  },
+  {
     id: 'ducha', unidad: 'uno', promo: 2,
     fotosResenas: ['img/resenas-ducha/rd1.webp?v=1','img/resenas-ducha/rd2.webp?v=1','img/resenas-ducha/rd3.webp?v=1','img/resenas-ducha/rd4.webp?v=1'],
     antesDespues: 'img/prod-ducha-ba.webp?v=1',
@@ -2231,5 +2361,6 @@ window.PRECIOS_APROBADOS = [
   22500, 34500, 42500,   /* colágeno NeoCell: 1 · 2 · 3 frascos, 500 bajo Clicka y Tu compra segura (James, 13-10) */
   25500, 37500, 49500,   /* sopapo destapador a presión: 1 · 2 · 3 sopapos, bajo BuyPepo y Mercachile (James, 15-10) */
   22990, 28990, 36990,   /* NeuraZenx Nerve Support: 1 · 2 · 3 frascos, bajo VentaClick 23.990 / 29.990 / 37.990 (James, 28-10) */
+  19990, 27990, 34990,   /* pelador multiuso 3 en 1 200489 (pack x2): 1 · 2 · 3 packs, bajo ANVI 20.990 y SmartShip/Trendo 22.990 (James, 11-12) */
   19500, 27990, 34990,   /* proyector navideño LED 187712: 1 · 2 · 3, bajo Kikora/Nochebuena 19.990 y Anugus 2 x 29.990 (James, 05-11) */
 ];

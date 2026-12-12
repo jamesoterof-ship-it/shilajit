@@ -1,0 +1,405 @@
+/* ============================================================
+   PELADOR MULTIUSO 3 EN 1 · v3 11-12-2026
+   Plano de ui-ux-pro-max, corrida 247, aprobado por James ("publícalo"):
+   Immersive/Interactive Experience + Micro-interactions.
+     fondo piedra #1C1917 · piedra media #44403C · dorado #A16207 con
+     letra blanca #FFFFFF · claro #FAFAF9 · texto #0C0A09 · apagado
+     #E8ECF0 / #475569 · borde #D6D3D1 · Russo One / Chakra Petch
+   SOLO estiliza las secciones propias (.pl-*). Reseñas, garantía,
+   preguntas, despacho, formulario y botón fijo quedan con el estilo de
+   siempre de la ficha (James 11-12: "no me puedes cambiar el estilo de
+   la reseña ni nada de eso"). No toca el encabezado ni el pie.
+   ============================================================ */
+
+body.p-pelador {
+  --pl-piedra: #1C1917;
+  --pl-piedra2: #44403C;
+  --pl-oro: #A16207;
+  --pl-blanco: #FFFFFF;
+  --pl-claro: #FAFAF9;
+  --pl-tinta: #0C0A09;
+  --pl-apagado: #E8ECF0;
+  --pl-gris: #475569;
+  --pl-borde: #D6D3D1;
+}
+.p-pelador .pl-fuera { display: none !important; }
+
+.p-pelador .pl-intro,
+.p-pelador .pl-rec,
+.p-pelador .pl-ben,
+.p-pelador .pl-oferta {
+  font-family: 'Chakra Petch', system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+.p-pelador .pl-h1,
+.p-pelador .pl-h2,
+.p-pelador .pl-pack__cant b,
+.p-pelador .pl-pack__pr {
+  font-family: 'Russo One', 'Chakra Petch', sans-serif;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* ---------- botones con respuesta al toque ---------- */
+.p-pelador .pl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 54px;
+  padding: 12px 22px;
+  border-radius: 14px;
+  border: 2px solid var(--pl-oro);
+  background: var(--pl-oro);
+  color: var(--pl-blanco);
+  font-family: 'Chakra Petch', sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .1s ease, background-color .2s ease, box-shadow .2s ease;
+  box-shadow: 0 6px 0 rgba(12, 10, 9, .55);
+}
+.p-pelador .pl-btn:hover { box-shadow: 0 8px 0 rgba(12, 10, 9, .55); transform: translateY(-1px); }
+.p-pelador .pl-btn:active { transform: translateY(5px); box-shadow: 0 1px 0 rgba(12, 10, 9, .55); }
+.p-pelador .pl-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.p-pelador .pl-btn--linea { background: transparent; border-color: var(--pl-blanco); color: var(--pl-blanco); box-shadow: none; }
+.p-pelador .pl-btn--linea:hover { background: rgba(255, 255, 255, .12); box-shadow: none; }
+.p-pelador .pl-btn--linea:active { box-shadow: none; transform: scale(.97); }
+.p-pelador .pl-btn:focus-visible,
+.p-pelador .pl-flecha:focus-visible,
+.p-pelador .pl-pack:focus-visible,
+.p-pelador .pl-nota:focus-visible,
+.p-pelador .pl-rec__pista:focus-visible {
+  outline: 3px solid var(--pl-blanco);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px var(--pl-oro);
+}
+.p-pelador .pl-chip {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 8px;
+  background: var(--pl-oro);
+  color: var(--pl-blanco);
+  font-weight: 700;
+  font-size: 13.5px;
+}
+
+/* ---------- 1 · pantalla completa con el video ---------- */
+.p-pelador .pl-intro {
+  position: relative;
+  min-height: calc(100svh - 52px);
+  min-height: max(600px, calc(100svh - 52px));
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  background: var(--pl-piedra);
+  color: var(--pl-blanco);
+}
+.p-pelador .pl-intro__vid {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.p-pelador .pl-intro__velo {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(28, 25, 23, .15) 0%, rgba(28, 25, 23, .25) 35%, rgba(28, 25, 23, .92) 68%, var(--pl-piedra) 100%);
+}
+.p-pelador .pl-intro__txt { position: relative; width: 100%; padding: 0 18px 26px; }
+.p-pelador .pl-nota {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  margin-bottom: 8px;
+  color: var(--pl-blanco);
+  text-decoration: none;
+  font-size: 15px;
+}
+.p-pelador .pl-estr { display: inline-flex; gap: 1px; }
+.p-pelador .pl-estr svg { width: 16px; height: 16px; fill: var(--pl-oro); stroke: var(--pl-blanco); stroke-width: 1; }
+.p-pelador .pl-h1 {
+  margin: 12px 0 14px;
+  font-size: clamp(34px, 10.4vw, 64px);
+  line-height: 1.02;
+  color: var(--pl-blanco);
+}
+.p-pelador .pl-h1 span { color: var(--pl-apagado); font-size: .72em; display: inline-block; margin-top: 6px; }
+.p-pelador .pl-datos {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 0;
+}
+.p-pelador .pl-datos li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, .35);
+  background: rgba(28, 25, 23, .6);
+  font-size: 14.5px;
+  font-weight: 600;
+}
+.p-pelador .pl-datos svg { width: 19px; height: 19px; fill: none; stroke: var(--pl-blanco); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.p-pelador .pl-intro__btns { display: grid; gap: 10px; }
+
+/* ---------- 2 · recorrido como historias ---------- */
+.p-pelador .pl-rec {
+  position: relative;
+  background: var(--pl-piedra);
+  padding: 14px 0 18px;
+}
+.p-pelador .pl-rec__barras {
+  display: flex;
+  gap: 5px;
+  padding: 0 14px 12px;
+}
+.p-pelador .pl-rec__barras i {
+  flex: 1;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--pl-piedra2);
+  overflow: hidden;
+}
+.p-pelador .pl-rec__barras b {
+  display: block;
+  height: 100%;
+  background: var(--pl-oro);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform .35s ease;
+}
+.p-pelador .pl-rec__barras i.pl-lleno b { transform: scaleX(1); }
+.p-pelador .pl-rec__pista {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+.p-pelador .pl-rec__pista::-webkit-scrollbar { display: none; }
+.p-pelador .pl-hist {
+  position: relative;
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  height: min(76svh, 660px);
+  min-height: 520px;
+  padding: 0 14px;
+  box-sizing: border-box;
+}
+.p-pelador .pl-hist img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  transform: scale(1.04);
+  transition: transform .6s ease;
+}
+.p-pelador .pl-hist--ahora img { transform: scale(1); }
+.p-pelador .pl-hist::after {
+  content: '';
+  position: absolute;
+  left: 14px; right: 14px; bottom: 0;
+  height: 62%;
+  border-radius: 0 0 20px 20px;
+  background: linear-gradient(180deg, rgba(28, 25, 23, 0) 0%, rgba(28, 25, 23, .85) 45%, var(--pl-piedra) 100%);
+  pointer-events: none;
+}
+.p-pelador .pl-hist__txt {
+  position: absolute;
+  left: 14px; right: 14px; bottom: 0;
+  z-index: 1;
+  padding: 0 18px 22px;
+  color: var(--pl-blanco);
+}
+.p-pelador .pl-hist__num {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .16);
+  font-size: 13.5px;
+  font-weight: 700;
+}
+.p-pelador .pl-hist .pl-h2 { margin: 10px 0 8px; font-size: clamp(27px, 8vw, 42px); line-height: 1.05; color: var(--pl-blanco); }
+.p-pelador .pl-hist p { margin: 0 0 14px; font-size: 17px; line-height: 1.45; color: var(--pl-apagado); }
+.p-pelador .pl-hist .pl-btn { width: 100%; }
+.p-pelador .pl-regla {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 16px;
+  padding-top: 20px;
+  font-weight: 700;
+  font-size: 14px;
+}
+.p-pelador .pl-regla i {
+  position: absolute;
+  left: 0; right: 0; top: 4px;
+  height: 10px;
+  border-radius: 5px;
+  background: var(--pl-oro);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 1.1s cubic-bezier(.2, .8, .2, 1) .2s;
+}
+.p-pelador .pl-hist--ahora .pl-regla i { transform: scaleX(1); }
+.p-pelador .pl-rec__ctrl {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 14px 0;
+  color: var(--pl-apagado);
+  font-size: 14px;
+  font-weight: 600;
+}
+.p-pelador .pl-flecha {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid var(--pl-piedra2);
+  background: var(--pl-piedra2);
+  color: var(--pl-blanco);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: transform .1s ease, background-color .2s ease;
+}
+.p-pelador .pl-flecha:hover { background: var(--pl-oro); border-color: var(--pl-oro); }
+.p-pelador .pl-flecha:active { transform: scale(.9); }
+.p-pelador .pl-flecha svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- 3 · beneficios que se revelan ---------- */
+.p-pelador .pl-ben { background: var(--pl-claro); color: var(--pl-tinta); padding: 40px 16px 34px; }
+.p-pelador .pl-ben .pl-h2 { margin: 0 0 18px; font-size: clamp(27px, 7.6vw, 40px); line-height: 1.08; color: var(--pl-piedra); }
+.p-pelador .pl-ba { position: relative; margin: 0 0 18px; border-radius: 20px; overflow: hidden; border: 1px solid var(--pl-borde); }
+.p-pelador .pl-ba img { display: block; width: 100%; }
+.p-pelador .pl-ba__et {
+  position: absolute;
+  left: 12px;
+  padding: 5px 13px;
+  border-radius: 8px;
+  font-family: 'Russo One', sans-serif;
+  font-size: 16px;
+}
+.p-pelador .pl-ba__et--a { top: 12px; background: var(--pl-piedra); color: var(--pl-blanco); }
+.p-pelador .pl-ba__et--d { top: calc(50% + 12px); background: var(--pl-oro); color: var(--pl-blanco); }
+.p-pelador .pl-ba figcaption { padding: 10px 14px; background: var(--pl-blanco); font-size: 13.5px; color: var(--pl-gris); }
+.p-pelador .pl-ben__lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.p-pelador .pl-ben__lista li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px;
+  border-radius: 16px;
+  background: var(--pl-blanco);
+  border: 1px solid var(--pl-borde);
+}
+.p-pelador .pl-ben__lista svg {
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  padding: 5px;
+  border-radius: 50%;
+  background: var(--pl-oro);
+  fill: none;
+  stroke: var(--pl-blanco);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  box-sizing: border-box;
+}
+.p-pelador .pl-ben__lista b { display: block; font-size: 17px; color: var(--pl-tinta); }
+.p-pelador .pl-ben__lista span { font-size: 15px; color: var(--pl-gris); }
+
+/* ---------- 4 · la oferta ---------- */
+.p-pelador .pl-oferta { background: var(--pl-piedra); color: var(--pl-blanco); padding: 40px 14px 36px; }
+.p-pelador .pl-oferta .pl-h2 { margin: 12px 0 18px; font-size: clamp(27px, 7.6vw, 40px); line-height: 1.08; color: var(--pl-blanco); }
+.p-pelador .pl-oferta__grid { display: grid; gap: 14px; }
+.p-pelador .pl-pack {
+  position: relative;
+  display: grid;
+  grid-template-columns: 74px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 16px 14px;
+  border-radius: 18px;
+  border: 2px solid var(--pl-piedra2);
+  background: var(--pl-piedra2);
+  color: var(--pl-blanco);
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  transition: transform .1s ease, border-color .2s ease;
+}
+.p-pelador .pl-pack:hover { border-color: var(--pl-oro); }
+.p-pelador .pl-pack:active { transform: scale(.98); }
+.p-pelador .pl-pack--pop { border-color: var(--pl-oro); background: var(--pl-blanco); color: var(--pl-tinta); padding-top: 24px; }
+.p-pelador .pl-pack--sel { outline: 3px solid var(--pl-oro); outline-offset: 2px; }
+.p-pelador .pl-pack__cinta {
+  position: absolute;
+  top: -12px;
+  left: 14px;
+  padding: 4px 11px;
+  border-radius: 8px;
+  background: var(--pl-oro);
+  color: var(--pl-blanco);
+  font-size: 13px;
+  font-weight: 700;
+}
+.p-pelador .pl-pack__cant {
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  border-radius: 14px;
+  background: var(--pl-piedra);
+  color: var(--pl-blanco);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+}
+.p-pelador .pl-pack--pop .pl-pack__cant { background: var(--pl-oro); }
+.p-pelador .pl-pack__cant b { display: block; font-size: 32px; margin-bottom: 3px; }
+.p-pelador .pl-pack__info { display: grid; gap: 2px; min-width: 0; }
+.p-pelador .pl-pack__nom { font-weight: 700; font-size: 16px; }
+.p-pelador .pl-pack__cada { font-size: 13.5px; color: var(--pl-apagado); }
+.p-pelador .pl-pack--pop .pl-pack__cada { color: var(--pl-gris); }
+.p-pelador .pl-pack__pr { text-align: right; font-size: 22px; line-height: 1.1; }
+.p-pelador .pl-pack__pr s { display: block; font-family: 'Chakra Petch', sans-serif; font-size: 13px; color: var(--pl-apagado); }
+.p-pelador .pl-pack--pop .pl-pack__pr s { color: var(--pl-gris); }
+.p-pelador .pl-oferta__nota { margin: 16px 0 0; font-size: 15px; line-height: 1.5; color: var(--pl-apagado); }
+
+/* ---------- aparecer al bajar (solo si el JS lo activa) ---------- */
+body.pl-anima .pl-rev { opacity: 0; transform: translateY(22px); transition: opacity .5s ease, transform .5s cubic-bezier(.2, .8, .2, 1); }
+body.pl-anima .pl-rev.pl-visto { opacity: 1; transform: none; }
+
+/* ---------- pantallas anchas ---------- */
+@media (min-width: 768px) {
+  .p-pelador .pl-intro__txt { max-width: 760px; margin: 0 auto; padding-bottom: 46px; }
+  .p-pelador .pl-intro__btns { grid-template-columns: auto auto; justify-content: start; }
+  .p-pelador .pl-hist { flex-basis: 50%; }
+  .p-pelador .pl-ben, .p-pelador .pl-oferta { padding-left: max(16px, calc(50% - 480px)); padding-right: max(16px, calc(50% - 480px)); }
+  .p-pelador .pl-oferta__grid { grid-template-columns: repeat(3, 1fr); }
+  .p-pelador .pl-pack { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+  .p-pelador .pl-pack__pr { text-align: center; }
+}
+
+/* ---------- reducir movimiento: todo quieto y visible ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .p-pelador .pl-btn, .p-pelador .pl-flecha, .p-pelador .pl-pack,
+  .p-pelador .pl-hist img, .p-pelador .pl-rec__barras b { transition: none; }
+  .p-pelador .pl-hist img { transform: none; }
+  .p-pelador .pl-regla i { transition: none; transform: scaleX(1); }
+}
