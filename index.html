@@ -2,6 +2,8 @@
 <html lang="es-CL">
 <head>
 <meta charset="utf-8">
+<script>/* 16-12: SMS/correo a clientes de página SIN WhatsApp → /?t=<id>-<clave> va a la confirmación del pedido (n8n conf-enlace-7c41). Sin ?t= no hace nada. */
+(function(){var m=/[?&]t=([0-9]+-[0-9a-f]{6})/.exec(location.search);if(m)location.replace("https://n8n-production-8a42.up.railway.app/webhook/conf-enlace-7c41?v="+m[1]);})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Verificacion del dominio jayegroup.com.co en Meta (negocio Jaye Group).
      TIENE que estar dentro del <head> y en el HTML de verdad: si se inyectara
