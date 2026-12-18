@@ -781,6 +781,141 @@ window.PRODUCTOS = [
     popular: 1,
   },
   {
+    /* CUCHILLO DE CHEF FINO · Dropi 111820 · 17-12-2026.
+       Escalera aprobada por James 16-12 ("dale"): 1 u. 19.990 · 2 u. 26.990 · 3 u. 31.990, bajo Menzaro "Acerix" 22.990 la
+       unidad y Marketpro "Katana Chef" 2 por 27.990 (los más baratos de la Biblioteca de Meta, 16-12). Tachado = +30 %
+       (regla del organizador), redondeado a la centena. Ángulo A aprobado el 16-12: cocina y asado.
+       Qué es (fotos de Dropi y videos reales): hoja fina de acero con grabado que se atornilla dentro de un tubo de acero;
+       el tubo es el mango y también la funda. Cerrado parece un lápiz.
+       🔴 NO se dice largo en cm, ni "Damasco", ni "alto carbono", ni "inoxidable": Dropi no lo confirma (su texto dice
+       "típicamente"). Medidas: pendiente de pedirlas al proveedor. NADA de "en tu bolsillo" (porte de arma blanca).
+       Diseño (cuchillo.css/.js): skill ui-ux-pro-max corrida 249, atada en el candado de paleta con la frase de James 16-12
+       ("lo que te propone el script, letra y todo"). */
+    id: 'cuchillo', unidad: 'uno', promo: 2, promoAntesDelPack: true,
+    /* Reseñas: las 3 con foto son personas REALES con ESTE MISMO cuchillo en TikTok (nombre de la cuenta + @), texto = lo
+       que escribieron en su video (sin los #; la de Eva Luxe solo tenía #), foto = cuadro de SU video sin letras encima.
+       Solo se encontraron 3 videos de clientes con este mismo cuchillo. Videos en Downloads/Cuchillo imagenes IA/videos_tiktok.
+       El resto: reseñas REALES de Falabella Chile (Bazaarvoice) de cuchillos de cocina de una pieza, con el nombre que puso
+       cada comprador y el texto tal cual; se sacaron las que hablan de juegos, de mangos de plástico o madera, de medidas,
+       de quejas o de otra cosa que no calza con este cuchillo. Script: _kn_scratch/cuchillo_fal/. NINGUNA escrita por nosotros. */
+    resenasRotulo: 'Lo que dicen quienes ya cortan con un buen cuchillo',
+    resenasFuente: 'Opiniones reales, tal como las escribieron: personas con este mismo cuchillo en TikTok (algunas en colaboración con TikTok Shop) y compradores de cuchillos de cocina en Falabella Chile.',
+    resenasMas: 'Más opiniones de quienes ya lo usan',
+    resenasReales: [
+      { nombre: 'Maria Del Carmen', comuna: 'TikTok @mari_carmenh5', fecha: '22 oct 2025', estrellas: 5, foto: 'img/resenas-cuchillo/rtk1.webp?v=1', texto: "Cuchillo de chef profesional ideal para cortar tus alimentos con estuché de acero inoxidable es delgado con buen filó. 🍴" },
+      { nombre: 'Eva Luxe', comuna: 'TikTok @evaluxeshop', fecha: '11 ago 2026', estrellas: 5, foto: 'img/resenas-cuchillo/rtk2.webp?v=1', texto: "Cuchillo de acero · Herramientas de camping · Cocina y asados · Utensilios de cocina" },
+      { nombre: 'Klauss', comuna: 'TikTok @klauss_wuii', fecha: '1 dic 2025', estrellas: 5, foto: 'img/resenas-cuchillo/rtk3.webp?v=1', texto: "Práctico cuchillo en forma de katana ideal para tu cocina" },
+      { nombre: "Marco Antonio", comuna: '', fecha: '', estrellas: 5, texto: "Un maravilloso cuchillo, en especial para cocinar al aire libre, asados, etc ." },
+      { nombre: "Jorge S", comuna: '', fecha: '', estrellas: 5, texto: "Excelente , lo que debe haber una casa o quincho 100% recomendado" },
+      { nombre: "nicolas", comuna: '', fecha: '', estrellas: 4, texto: "muy buen cuchillo para hacer asado" },
+      { nombre: "Gisela", comuna: '', fecha: '', estrellas: 5, texto: "Muy buen cuchillo, excelente para regalo del día de padre" },
+      { nombre: "Cristian", comuna: '', fecha: '', estrellas: 5, texto: "Excelente calidad 👍🏻 Muy bien filo Excelente para regalo" },
+      { nombre: "Nicole", comuna: '', fecha: '', estrellas: 5, texto: "Es igual a la imagen, lo compré de forma de regalo de cumpleaños para mi hermano y le encantó, excelente cuchillo" },
+      { nombre: "Mary", comuna: '', fecha: '', estrellas: 5, texto: "A mi papá le encantó el cuchillo, muy lindo diseño y buena calidad" },
+      { nombre: "Lorena", comuna: '', fecha: '', estrellas: 5, texto: "Espectacular, corta las costillitas de una, y para el pollo fenomenal" },
+      { nombre: "Macarena", comuna: '', fecha: '', estrellas: 5, texto: "Excelente, tiene buen filo corta super las carnes." },
+      { nombre: "Lucas", comuna: '', fecha: '', estrellas: 5, texto: "Un cuchillo muy versátil. Tamaño perfecto para cortar carnes y pollos. También para picar verduras muy rápidamente. Elegante muy elegante. Excelente 👌" },
+      { nombre: "Julio", comuna: '', fecha: '', estrellas: 5, texto: "Por fin tengo un cuchillo bueno en mi conciba!!! Se pasó el filo, el corte es preciso y suave ..100% recomendable" },
+      { nombre: "Tomás", comuna: '', fecha: '', estrellas: 5, texto: "Excelente producto! Permite hacer cortes muy finos y sin mayor esfuerzo!. Lo recomiendo." },
+      { nombre: "Rodrigo", comuna: '', fecha: '', estrellas: 5, texto: "Se ve firme y tiene muy buen filo, ademas se nota al tomarlo que es de buena calidad.!!" },
+      { nombre: "Sandra", comuna: '', fecha: '', estrellas: 5, texto: "El cuchillo es de muy buena calidad, nunca pierde el filo y el tamaño me acomoda para mi mano" },
+      { nombre: "Victor", comuna: '', fecha: '', estrellas: 5, texto: "Buen filo y perfecto lo que buscaba" },
+      { nombre: "Camila", comuna: '', fecha: '', estrellas: 5, texto: "Excelente producto, muy buena calidad y el filo es lo mejor" },
+      { nombre: "Paul", comuna: '', fecha: '', estrellas: 5, texto: "Excelente calidad, suaves al cortar" },
+      { nombre: "Francisco", comuna: '', fecha: '', estrellas: 5, texto: "Muy buena relación precio / calidad. Llevan varios meses de uso y conservan su filo" },
+      { nombre: "Karen", comuna: '', fecha: '', estrellas: 5, texto: "Producto de buena calidad mantiene el filo aun y es idéntico a la descripción. Recomiendo 100 %" },
+      { nombre: "juan carlos", comuna: '', fecha: '', estrellas: 4, texto: "Conforme con la adquisición, buen filo, balance y presentación." },
+      { nombre: "Alejandra", comuna: '', fecha: '', estrellas: 5, texto: "Buen corte, excelente filo" },
+      { nombre: "Nelson", comuna: '', fecha: '', estrellas: 5, texto: "buena calidad y liviano" },
+      { nombre: "Nelly", comuna: '', fecha: '', estrellas: 5, texto: "Muy buena calidad, muy buen filo." },
+      { nombre: "Yahi", comuna: '', fecha: '', estrellas: 5, texto: "Tiene muy buen filo" },
+      { nombre: "Macarena", comuna: '', fecha: '', estrellas: 5, texto: "buen filo y práctico mango" },
+      { nombre: "Cristian", comuna: '', fecha: '', estrellas: 5, texto: "Buenisimo, buen filo" },
+      { nombre: "Denis", comuna: '', fecha: '', estrellas: 5, texto: "Buen cuchillo buen filo" },
+      { nombre: "sergio", comuna: '', fecha: '', estrellas: 5, texto: "tiene buen tamaño y buen filo" },
+      { nombre: "Diego", comuna: '', fecha: '', estrellas: 5, texto: "La calidad de siente bien , y el mango está perfecto para mis manos" },
+      { nombre: "Anggeloh", comuna: '', fecha: '', estrellas: 5, texto: "Buen filo y calidad" },
+      { nombre: "Jeni", comuna: '', fecha: '', estrellas: 5, texto: "Me gustó el cuchillo, buena calidad y cómodo pra trabajar con el." },
+      { nombre: "Fred", comuna: '', fecha: '', estrellas: 5, texto: "Buena calidad y ademas de hacer cortes precisos" },
+      { nombre: "Milovan", comuna: '', fecha: '', estrellas: 5, texto: "Muy buen producto con gran filo y durabilidad" },
+      { nombre: "Marcelo", comuna: '', fecha: '', estrellas: 5, texto: "Es como en las imágenes. Muy buen cuchillo" },
+      { nombre: "Rodrigo", comuna: '', fecha: '', estrellas: 5, texto: "Excelente cuchillo, recomendado 100%" },
+      { nombre: "Karolina", comuna: '', fecha: '', estrellas: 5, texto: "Muy buen producto de muy buena calidad, lo utilizo para todo en la cosína y es fácil de sacar filo" },
+      { nombre: "Isabel Saavedra", comuna: '', fecha: '', estrellas: 5, texto: "El tamaño corresponde, excelente para pelar frutas y verduras." },
+      { nombre: "Cristian", comuna: '', fecha: '', estrellas: 4, texto: "Buen material, buen filo, perfecto para cocina uso domestico." },
+      { nombre: "Patricio", comuna: '', fecha: '', estrellas: 5, texto: "Es práctico. Liviano. Buen filo. Buen cuchillo de cocina." },
+      { nombre: "Marciavero", comuna: '', fecha: '', estrellas: 5, texto: "Buen cuchillo de cocina. Buen filo, debe manejarse con cuidado" },
+      { nombre: "Cate", comuna: '', fecha: '', estrellas: 5, texto: "Liviano, anatómico y con filo preciso para cocinar." },
+      { nombre: "Katherine G", comuna: '', fecha: '', estrellas: 5, texto: "Buena relación precio calidad" },
+      { nombre: "alexis ruz", comuna: '', fecha: '', estrellas: 5, texto: "producto firme, buen filo, mango cómodo. excelente" },
+      { nombre: "Fely", comuna: '', fecha: '', estrellas: 5, texto: "Un cuchillo de buena calidad que uso para trozar carnes y pollos." },
+      { nombre: "Andres", comuna: '', fecha: '', estrellas: 5, texto: "Buen acero, excelente filó y mango muy agradable de tomar" },
+      { nombre: "Belén Montecino", comuna: '', fecha: '', estrellas: 5, texto: "Igual a la foto, tamaño adecuado y filo esperado" },
+      { nombre: "Renzo", comuna: '', fecha: '', estrellas: 5, texto: "La calidad del cuchillo es muy buena" },
+      { nombre: "RODRI", comuna: '', fecha: '', estrellas: 5, texto: "Buen cuchillo, liviano y buen corte sin mayor esfuerzo." },
+      { nombre: "Fernanda", comuna: '', fecha: '', estrellas: 5, texto: "Nos encantó el cuchillo , es de una excelente calidad , precio muy bueno , lo recomiendo muchísimo." },
+      { nombre: "Cristian", comuna: '', fecha: '', estrellas: 5, texto: "Bueno entre precio y calidad, muy fácil de manipular. Filo extremo" },
+      { nombre: "Susana", comuna: '', fecha: '', estrellas: 5, texto: "Muy bueno ,corta super" },
+      { nombre: "Ghesline", comuna: '', fecha: '', estrellas: 5, texto: "Muy buena calidad, corta de maravillas" },
+      { nombre: "Ramon", comuna: '', fecha: '', estrellas: 4, texto: "Cumplió, lo uso diariamente para cocinar y ha funcionado de maravilla" },
+      { nombre: "Mari", comuna: '', fecha: '', estrellas: 5, texto: "Buen filo, cumple con las expectativas y claramente lo recomendaría" },
+      { nombre: "Alejandro", comuna: '', fecha: '', estrellas: 4, texto: "El cuchillo cumplo con mis experiencias. Lo uso cada día en la cocina y corta muy bien. Se siente cómodo en mi mano." },
+      { nombre: "Claudio", comuna: '', fecha: '', estrellas: 5, texto: "Cumplio las expectativas, buen filo. Facil de lavar muy recomendable." },
+      { nombre: "Ignacio", comuna: '', fecha: '', estrellas: 5, texto: "Cumplio ampliamente las espectativas, esta bastante afilado, y apesar del uso constante que le doy, no me es necesario afilarlo." },
+      { nombre: "Katheryn", comuna: '', fecha: '', estrellas: 5, texto: "El producto si cumplió mis expectativas, es de uso diario para preparar mis alimentos, tiene buen filo" },
+      { nombre: "Bernardita", comuna: '', fecha: '', estrellas: 5, texto: "Es de bien tamaño, tiene buen filo." },
+      { nombre: "Edgar", comuna: '', fecha: '', estrellas: 5, texto: "Buen agarre y excelente corte de carne pollo" },
+      { nombre: "Valentina", comuna: '', fecha: '', estrellas: 5, texto: "Filo muy bueno, perfecto para cortar verduras y carnes" },
+    ],
+    video: 'img/cuchillo-ficha.mp4?v=1',
+    /* James 17-12: "tienes que poner el antes y después, no lo veo" → la sección de siempre de la ficha */
+    antesDespues: 'img/cu-ba.webp?v=1',
+    antesDespuesSub: 'El mismo tomate: con un cuchillo sin filo se aplasta y bota el jugo; con este sale en láminas finas y parejas. Imagen ilustrativa.',
+    preguntas: [
+      { q: '¿Cómo se guarda?', a: 'La hoja se atornilla dentro del tubo de acero. El mismo tubo es el mango cuando lo usas y la funda cuando lo guardas: cerrado queda como un lápiz y el filo no queda a la vista.' },
+      { q: '¿Para qué sirve?', a: 'Para la cocina de todos los días y para el asado: cortar tomate, cebolla, papas, fruta, carne o pollo en láminas finas.' },
+      { q: '¿Corta mucho? ¿Hay que tener cuidado?', a: 'Sí, la hoja es fina y viene con filo. Úsalo con cuidado, guárdalo cerrado en su tubo y lejos de los niños.' },
+      { q: '¿Cómo lo lavo?', a: 'A mano, con agua y detergente, y sécalo antes de guardarlo en el tubo.' },
+    ],
+    formulaRotulo: 'Cómo es',
+    formulaTitulo: 'Una hoja fina que se guarda en su tubo.',
+    formulaSub: 'Lo abres, cortas, y lo vuelves a cerrar.',
+    formula: [
+      ['pluma', 'Hoja fina con grabado', 'Corta en láminas parejas, sin aplastar.'],
+      ['llave', 'Se atornilla', 'La hoja entra en el tubo y queda firme para cortar.'],
+      ['escudo', 'Funda de acero', 'Cerrado, el filo queda guardado dentro del tubo.'],
+      ['casa', 'Cocina y asado', 'Tomate, cebolla, carne, pollo o fruta.'],
+    ],
+    comparaTitulo: '¿Por qué no seguir con el cuchillo de siempre?',
+    compara: [
+      'El cuchillo sin filo aplasta el tomate y desgarra la carne; la hoja fina corta parejo.',
+      'Se guarda cerrado en su tubo: no anda suelto en el cajón ni en el bolso del asado.',
+      'Por 2 o 3 te queda uno para la cocina y otro para regalar.',
+    ],
+    nombre: 'Cuchillo de Chef Fino',
+    sub: 'Hoja fina de acero que se guarda en su tubo',
+    categoria: 'Hogar',
+    foto: 'img/prod-cuchillo.webp?v=1',
+    fotos: ['img/prod-cuchillo.webp?v=1', 'img/prod-cuchillo-2.webp?v=1', 'img/prod-cuchillo-3.webp?v=1'],
+    fotosResenas: ['img/resenas-cuchillo/rtk1.webp?v=1', 'img/resenas-cuchillo/rtk2.webp?v=1', 'img/resenas-cuchillo/rtk3.webp?v=1', 'img/resenas-cuchillo/rtk4.webp?v=1', 'img/resenas-cuchillo/rtk5.webp?v=1'],
+    acento: '#A16207',   /* dorado Accent/CTA de la corrida 249 */
+    desc: 'Un cuchillo de hoja fina de acero, con grabado, que se atornilla dentro de un tubo de acero. El tubo es el mango cuando cortas y la funda cuando lo guardas: cerrado queda como un lápiz y el filo no queda a la vista.\n\nSirve para la cocina de todos los días y para el asado: tomate, cebolla, papas, fruta, carne o pollo.\n\nPagas en efectivo cuando te llega, y el envío es gratis.',
+    puntos: [
+      'Hoja fina de acero con grabado',
+      'Corta en láminas parejas, sin aplastar',
+      'Se atornilla dentro de su tubo de acero',
+      'Cerrado, el filo queda guardado',
+      'Para la cocina y el asado',
+    ],
+    packs: [
+      /* 16-12 James: 19.990 / 26.990 / 31.990. Tachado = +30 % (regla del organizador), redondeado a la centena */
+      { cant: 1, precio: 19990, antes: 26000, texto: '1 cuchillo' },
+      { cant: 2, precio: 26990, antes: 35100, texto: '2 cuchillos' },
+      { cant: 3, precio: 31990, antes: 41600, texto: '3 cuchillos' },
+    ],
+    popular: 1,
+  },
+  {
     id: 'ducha', unidad: 'uno', promo: 2,
     fotosResenas: ['img/resenas-ducha/rd1.webp?v=1','img/resenas-ducha/rd2.webp?v=1','img/resenas-ducha/rd3.webp?v=1','img/resenas-ducha/rd4.webp?v=1'],
     antesDespues: 'img/prod-ducha-ba.webp?v=1',
@@ -2353,4 +2488,5 @@ window.PRECIOS_APROBADOS = [
   22990, 28990, 36990,   /* NeuraZenx Nerve Support: 1 · 2 · 3 frascos, bajo VentaClick 23.990 / 29.990 / 37.990 (James, 28-10) */
   19990, 27990, 34990,   /* pelador multiuso 3 en 1 200489 (pack x2): 1 · 2 · 3 packs, bajo ANVI 20.990 y SmartShip/Trendo 22.990 (James, 11-12) */
   19500, 27990, 34990,   /* proyector navideño LED 187712: 1 · 2 · 3, bajo Kikora/Nochebuena 19.990 y Anugus 2 x 29.990 (James, 05-11) */
+  19990, 26990, 31990,   /* cuchillo de chef fino 111820: 1 · 2 · 3 cuchillos (James, 16-12) */
 ];

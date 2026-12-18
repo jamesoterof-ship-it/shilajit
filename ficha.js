@@ -576,7 +576,9 @@
      foco. */
   /* 03-10 (James): solo lo que SE ESTÁ VENDIENDO. Panel, últimos 7 días: organizador 932 · lymphoria 83 ·
      lentes 67 · antena 58 · máscara 18. El cargador ya no se vende y el foco/guirnalda casi nada. */
-  var MAS_VENDIDOS = ['organizador', 'lentes', 'antena', 'lymphoria', 'mascara'];
+  /* 17-12 (James, en la ficha del cuchillo: "tienen que estar los que se están vendiendo ahora mismo en Chile").
+     Panel fin_ventas_wa Chile, últimos 7 días: organizador 240 · nerve 56 · pelador 47 · tabletas 21. */
+  var MAS_VENDIDOS = ['organizador', 'nerve', 'pelador', 'tabletas'];
   var otros = TODOS
     .filter(function (x) { return x.id !== p.id && MAS_VENDIDOS.indexOf(x.id) >= 0; })
     .sort(function (a, b) { return MAS_VENDIDOS.indexOf(a.id) - MAS_VENDIDOS.indexOf(b.id); })
