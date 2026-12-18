@@ -146,16 +146,8 @@
         '<h2 class="cf-h2" id="cf-h2d">' + palabras('Lleva 2: uno para la cocina y otro para el asado.') + '</h2>' +
         '<p class="cf-p">Pagas en efectivo cuando te llega. El envío es gratis a todo Chile.</p>' +
         '<figure class="cf-cierre__foto"><img src="img/cu-promo.webp?v=1" alt="Dos cuchillos con sus tubos sobre una tabla de asado" loading="lazy" width="900" height="900"></figure>' +
-        '<ul class="cf-packs">' +
-          p.packs.map(function (k, i) {
-            return '<li class="cf-pack' + (i === top ? ' cf-pack--top' : '') + '">' +
-              (i === top ? '<span class="cf-etq">El más pedido</span>' : '') +
-              '<span class="cf-pack__n">' + esc(k.texto) + '</span>' +
-              '<span class="cf-pack__precio">' + pesos(k.precio) + '</span>' +
-              '<small>' + (k.cant > 1 ? pesos(k.precio / k.cant) + ' cada uno' : 'Envío gratis') + '</small>' +
-            '</li>';
-          }).join('') +
-        '</ul>' +
+        /* James 17-12: "pones 2 secciones de promoción" → aquí ya no van las tarjetas de precios;
+           la oferta queda solo en la tarjeta de promoción de la ficha y en el formulario */
         '<a class="cf-btn cf-btn--prim" href="#pedir">' + ICO.carro + 'Pedir ahora · pago al recibir</a>' +
       '</div>' +
     '</section>';
