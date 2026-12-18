@@ -180,6 +180,12 @@ body.p-cuchillo #prod .summary b, body.p-cuchillo #prod button.pack span { color
 body.p-cuchillo #prod .gar-chips span { background: var(--cf-carta); border-color: var(--cf-linea); }
 body.p-cuchillo #prod .info .s, body.p-cuchillo #prod .desc, body.p-cuchillo #prod .summary .desc { color: var(--cf-acento); }
 body.p-cuchillo #prod button.pack span.tag { color: var(--cf-sobre-acento); }
+/* "Despachamos con" (James 17-12: "eso se ve feo"): como en la página oscura de la ampolleta (aprobada 06-10),
+   el primer logo (Bluexpress, fondo propio) va en un sticker redondeado; Starken queda igual */
+body.p-cuchillo #prod .carriers { border-top-color: var(--cf-linea); }
+body.p-cuchillo #prod .carriers .cl { color: var(--cf-txt2); }
+body.p-cuchillo #prod .carriers .cbadges { display: flex; align-items: center; justify-content: center; gap: 18px; height: auto; overflow: visible; }
+body.p-cuchillo #prod .carriers .cbadges img:first-child { display: block; height: 38px; width: auto; background: var(--cf-blanco); padding: 7px 14px; border-radius: 10px; box-shadow: 0 4px 12px rgba(23,23,23,0.6); }
 /* los campos del formulario siguen blancos con letra oscura: se leen mejor */
 body.p-cuchillo #prod input, body.p-cuchillo #prod select, body.p-cuchillo #prod textarea { background: var(--cf-blanco); color: var(--cf-noche); }
 
