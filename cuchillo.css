@@ -56,7 +56,10 @@
 .cf-mini:hover { background: rgba(161,98,7,0.22); box-shadow: 0 0 24px rgba(161,98,7,0.35); }
 
 /* ---------- 0 · GANCHO: título enorme arriba, video al centro, datos a un lado y precio al otro ---------- */
-.cf-intro { background: var(--cf-noche); color: var(--cf-blanco); padding: 34px 18px 64px; overflow: hidden; text-align: center; }
+.cf-intro { background: var(--cf-noche); color: var(--cf-blanco); padding: 24px 18px 64px; overflow: hidden; text-align: center; }
+/* James 17-12: el video es lo PRIMERO que se ve; las letras van debajo */
+.cf-intro__txt { width: 100%; max-width: 520px; }
+.cf-intro > .cf-lado { margin: 22px auto 0; }
 .cf-intro__halo { position: absolute; left: 50%; top: 44%; width: 120vw; max-width: 1100px; aspect-ratio: 1; transform: translate(-50%, -50%); z-index: -1; pointer-events: none;
   background: radial-gradient(closest-side, rgba(161,98,7,0.22), rgba(161,98,7,0.06) 55%, rgba(23,23,23,0) 75%); }
 .cf-nota { display: inline-flex; align-items: center; gap: 8px; font-family: var(--cf-cuerpo); font-size: 14px; color: var(--cf-txt2); text-decoration: none; margin-bottom: 12px; }
@@ -141,17 +144,20 @@
 
 /* ---------- la ficha de siempre, en oscuro (solo colores; la estructura no cambia) ---------- */
 body.p-cuchillo { background: var(--cf-noche); }
-body.p-cuchillo #prod { background: var(--cf-noche); color: var(--cf-claro); }
-body.p-cuchillo #prod .bloque { background: var(--cf-noche); color: var(--cf-claro); }
+body.p-cuchillo #prod { background: var(--cf-noche); }
+/* James 17-12: "me cambiaste todo el estilo de la promoción" → la tarjeta de promoción (.promo-sec) queda
+   como en todas las fichas; solo el fondo de su sección es oscuro */
+body.p-cuchillo #prod .bloque { background: var(--cf-noche); }
+body.p-cuchillo #prod .bloque:not(.promo-sec) { color: var(--cf-claro); }
 body.p-cuchillo #prod .bloque:nth-of-type(even) { background: rgba(64,64,64,0.28); }
 body.p-cuchillo #prod .fondoClaro { background: rgba(64,64,64,0.28); }
-body.p-cuchillo #prod .bloque h2, body.p-cuchillo #prod .bloque h3, body.p-cuchillo #prod .bloque h4,
-body.p-cuchillo #prod .bloque b, body.p-cuchillo #prod .bloque strong, body.p-cuchillo #prod .bloque summary,
+body.p-cuchillo #prod .bloque:not(.promo-sec) h2, body.p-cuchillo #prod .bloque:not(.promo-sec) h3, body.p-cuchillo #prod .bloque:not(.promo-sec) h4,
+body.p-cuchillo #prod .bloque:not(.promo-sec) b, body.p-cuchillo #prod .bloque:not(.promo-sec) strong, body.p-cuchillo #prod .bloque:not(.promo-sec) summary,
 body.p-cuchillo #prod .form h2, body.p-cuchillo #prod .form h3, body.p-cuchillo #prod .form b, body.p-cuchillo #prod .form strong { color: var(--cf-blanco); }
-body.p-cuchillo #prod .bloque p, body.p-cuchillo #prod .bloque li, body.p-cuchillo #prod .bloque small,
-body.p-cuchillo #prod .bloque dd, body.p-cuchillo #prod .bloque td, body.p-cuchillo #prod .form p, body.p-cuchillo #prod .form small,
+body.p-cuchillo #prod .bloque:not(.promo-sec) p, body.p-cuchillo #prod .bloque:not(.promo-sec) li, body.p-cuchillo #prod .bloque:not(.promo-sec) small,
+body.p-cuchillo #prod .bloque:not(.promo-sec) dd, body.p-cuchillo #prod .bloque:not(.promo-sec) td, body.p-cuchillo #prod .form p, body.p-cuchillo #prod .form small,
 body.p-cuchillo #prod .form label { color: var(--cf-txt2); }
-body.p-cuchillo #prod .promo-card, body.p-cuchillo #prod .res, body.p-cuchillo #prod .rsc, body.p-cuchillo #prod .sello,
+body.p-cuchillo #prod .res, body.p-cuchillo #prod .rsc, body.p-cuchillo #prod .sello,
 body.p-cuchillo #prod .oc, body.p-cuchillo #prod .oc .im, body.p-cuchillo #prod .gar-card, body.p-cuchillo #prod details,
 body.p-cuchillo #prod .faq-item, body.p-cuchillo #prod .cir, body.p-cuchillo #prod table.cmp, body.p-cuchillo #prod table.cmp th,
 body.p-cuchillo #prod .btn-write, body.p-cuchillo #prod .masRs, body.p-cuchillo #prod .formcard, body.p-cuchillo #prod .summary,
@@ -173,10 +179,6 @@ body.p-cuchillo #prod .info .t, body.p-cuchillo #prod .pr .n, body.p-cuchillo #p
 body.p-cuchillo #prod .summary b, body.p-cuchillo #prod button.pack span { color: var(--cf-claro); }
 body.p-cuchillo #prod .gar-chips span { background: var(--cf-carta); border-color: var(--cf-linea); }
 body.p-cuchillo #prod .info .s, body.p-cuchillo #prod .desc, body.p-cuchillo #prod .summary .desc { color: var(--cf-acento); }
-/* el reloj de la promoción: cajas oscuras con el número blanco */
-body.p-cuchillo #prod .cuenta > div { background: var(--cf-carta); border-color: rgba(161,98,7,0.5); }
-body.p-cuchillo #prod .cuenta b { color: var(--cf-blanco); }
-body.p-cuchillo #prod .cuenta span { color: var(--cf-txt2); }
 body.p-cuchillo #prod button.pack span.tag { color: var(--cf-sobre-acento); }
 /* los campos del formulario siguen blancos con letra oscura: se leen mejor */
 body.p-cuchillo #prod input, body.p-cuchillo #prod select, body.p-cuchillo #prod textarea { background: var(--cf-blanco); color: var(--cf-noche); }
@@ -184,10 +186,12 @@ body.p-cuchillo #prod input, body.p-cuchillo #prod select, body.p-cuchillo #prod
 /* ---------- computador ---------- */
 @media (min-width: 900px) {
   .cf-intro { padding: 56px 40px 90px; }
-  .cf-intro__escena { grid-template-columns: 1fr auto 1fr; gap: 44px; max-width: 1200px; margin: 0 auto; align-items: center; }
-  .cf-lado { max-width: 300px; }
-  .cf-lado--izq { justify-self: end; }
-  .cf-lado--der { justify-self: start; }
+  .cf-intro__escena { grid-template-columns: auto 1fr; gap: 64px; max-width: 1100px; margin: 0 auto; align-items: center; justify-items: start; text-align: left; }
+  .p-cuchillo .cf-intro .cf-intro__txt h1.cf-h1 { font-size: clamp(48px, 4.6vw, 66px); margin-left: 0; max-width: 14ch; }
+  .cf-intro { padding-top: 36px; }
+  .cf-intro__txt .cf-intro__sub { margin-left: 0; }
+  .cf-intro__txt .cf-precio { max-width: 380px; }
+  .cf-intro > .cf-lado { grid-template-columns: repeat(3, 1fr); max-width: 1100px; margin-top: 40px; }
   .cf-marco { width: 380px; }
   .cf-hist { padding: 40px 40px 60px; }
   .cf-hist__in { display: grid; grid-template-columns: 1.05fr 1fr; gap: 64px; align-items: start; }

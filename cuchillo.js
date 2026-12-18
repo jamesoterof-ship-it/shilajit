@@ -57,16 +57,8 @@
     var uno = p.packs[0].precio, pre = Math.floor(uno * 0.9 / 100) * 100;
     return '<section class="cf-intro cf-grano" id="cf-gancho" aria-labelledby="cf-h1">' +
       '<div class="cf-intro__halo" aria-hidden="true"></div>' +
-      (total ? '<a class="cf-nota" href="#resenas"><span class="cf-estr" aria-hidden="true">' + ICO.estrella + ICO.estrella + ICO.estrella + ICO.estrella + ICO.estrella + '</span>' +
-        '<b>' + nota + '</b>&nbsp;· ' + total + ' opiniones</a>' : '') +
-      '<h1 class="cf-h1" id="cf-h1" aria-label="Corta fino. Se guarda en su tubo."><span aria-hidden="true">' + letras('Corta fino.') + ' <em>' + letras('Se guarda en su tubo.') + '</em></span></h1>' +
-      '<p class="cf-intro__sub">Hoja de acero delgada, con grabado. Láminas parejas de tomate, papa o asado, y cuando terminas, la hoja se guarda dentro de su tubo de metal.</p>' +
+      /* James 17-12: "baja las letras y pon el video primero, es lo primero que se tiene que ver" */
       '<div class="cf-intro__escena">' +
-        '<div class="cf-lado cf-lado--izq">' +
-          '<div class="cf-dato">' + ICO.efectivo + '<span><b>Pagas al recibir</b><small>En efectivo, cuando te llega</small></span></div>' +
-          '<div class="cf-dato">' + ICO.camion + '<span><b>Envío gratis</b><small>A todo Chile</small></span></div>' +
-          '<div class="cf-dato">' + ICO.reloj + '<span><b>2 a 4 días hábiles</b><small>Te llega a la puerta</small></span></div>' +
-        '</div>' +
         '<div class="cf-marco">' +
           '<video class="cf-intro__vid" autoplay muted loop playsinline preload="metadata" poster="img/cu-poster.webp?v=1" width="540" height="960"' +
             ' aria-label="Una clienta cortando papas y limones en láminas finas con el cuchillo">' +
@@ -74,7 +66,11 @@
           '<span class="cf-sello" aria-hidden="true"><span><b>2x</b>cocina<br>y asado</span></span>' +
           '<span class="cf-real">Video real de una clienta</span>' +
         '</div>' +
-        '<div class="cf-lado cf-lado--der">' +
+        '<div class="cf-intro__txt">' +
+          (total ? '<a class="cf-nota" href="#resenas"><span class="cf-estr" aria-hidden="true">' + ICO.estrella + ICO.estrella + ICO.estrella + ICO.estrella + ICO.estrella + '</span>' +
+            '<b>' + nota + '</b>&nbsp;· ' + total + ' opiniones</a>' : '') +
+          '<h1 class="cf-h1" id="cf-h1" aria-label="Corta fino. Se guarda en su tubo."><span aria-hidden="true">' + letras('Corta fino.') + ' <em>' + letras('Se guarda en su tubo.') + '</em></span></h1>' +
+          '<p class="cf-intro__sub">Hoja de acero delgada, con grabado. Láminas parejas de tomate, papa o asado, y cuando terminas, la hoja se guarda dentro de su tubo de metal.</p>' +
           '<div class="cf-precio">' +
             '<div class="cf-precio__desde">Desde</div>' +
             '<div class="cf-precio__n">' + pesos(uno) + '</div>' +
@@ -83,6 +79,11 @@
             '<a class="cf-btn cf-btn--sec" href="#cf-historia">Ver la historia</a>' +
           '</div>' +
         '</div>' +
+      '</div>' +
+      '<div class="cf-lado">' +
+        '<div class="cf-dato">' + ICO.efectivo + '<span><b>Pagas al recibir</b><small>En efectivo, cuando te llega</small></span></div>' +
+        '<div class="cf-dato">' + ICO.camion + '<span><b>Envío gratis</b><small>A todo Chile</small></span></div>' +
+        '<div class="cf-dato">' + ICO.reloj + '<span><b>2 a 4 días hábiles</b><small>Te llega a la puerta</small></span></div>' +
       '</div>' +
       '<a class="cf-bajar" href="#cf-historia">Baja y mira cómo funciona' + ICO.abajo + '</a>' +
     '</section>';
@@ -230,10 +231,11 @@
       .to('.cf-h1 .cf-l', { y: -10, duration: 0.25, stagger: 0.03, ease: 'power2.out' })
       .to('.cf-h1 .cf-l', { y: 0, duration: 0.4, stagger: 0.03, ease: 'bounce.out' }, 0.25);
     g.from('.cf-nota, .cf-intro__sub', { opacity: 0, y: 20, duration: 0.45, stagger: 0.1, delay: 0.5, ease: 'power2.out', clearProps: C });
-    g.from('.cf-marco', { opacity: 0, y: 90, rotateX: 25, scale: 0.9, transformPerspective: 1000, duration: 0.9, delay: 0.35, ease: 'power3.out', clearProps: C });
+    /* el video se ve de inmediato: solo un leve giro de entrada, sin esperar ni esconderse */
+    g.from('.cf-marco', { y: 24, rotateX: 10, scale: 0.97, transformPerspective: 1000, duration: 0.45, ease: 'power3.out', clearProps: 'transform' });
     g.from('.cf-sello', { opacity: 0, scale: 0, rotate: -140, duration: 0.6, delay: 1, ease: 'back.out(1.9)', clearProps: C });
     g.to('.cf-sello', { y: -8, duration: 1.6, delay: 1.7, yoyo: true, repeat: -1, ease: 'sine.inOut' });
-    g.from('.cf-lado--izq .cf-dato', { opacity: 0, x: PC ? -60 : 0, y: PC ? 0 : 30, duration: 0.5, stagger: 0.12, delay: 0.75, ease: 'power3.out', clearProps: C });
+    g.from('.cf-lado .cf-dato', { opacity: 0, y: 30, duration: 0.5, stagger: 0.12, delay: 0.75, ease: 'power3.out', clearProps: C });
     g.from('.cf-precio', { opacity: 0, x: PC ? 60 : 0, y: PC ? 0 : 30, duration: 0.5, delay: 0.95, ease: 'power3.out', clearProps: C });
     g.from('.cf-intro__halo', { opacity: 0, scale: 0.6, duration: 1.2, ease: 'power2.out', clearProps: C });
 
