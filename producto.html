@@ -45,7 +45,7 @@ window.__SOLO_LO_SUYO = { organizador: 1, nerve: 1, tabletas: 1, neocell: 1, lym
    ['ampolleta', 'ampolleta.css?v=8'], ['tabletas', 'tabletas.css?v=5'], ['neocell', 'neocell.css?v=12'], ['dexe', 'dexe.css?v=8'],
    ['sopapo', 'sopapo.css?v=9'], ['lentes', 'lentes.css?v=2'], ['nerve', 'nerve.css?v=12'], ['clorofila', 'clorofila.css?v=23'],
    ['lymphoria', 'lymphoria.css?v=23'], ['antena', 'antena.css?v=6'], ['cargador', 'cargador.css?v=23'], ['guirnalda', 'guirnalda.css?v=30'],
-   ['foco', 'foco.css?v=19'], ['mascara', 'mascara.css?v=1'], ['proyector', 'proyector.css?v=3'], ['pelador', 'pelador.css?v=12'], ['cuchillo', 'cuchillo.css?v=2']
+   ['foco', 'foco.css?v=19'], ['mascara', 'mascara.css?v=1'], ['proyector', 'proyector.css?v=3'], ['pelador', 'pelador.css?v=12'], ['cuchillo', 'cuchillo.css?v=5']
   ].forEach(function (x) { if (!solo || x[0] === P) document.write('<link rel="stylesheet" href="' + x[1] + '">'); });
 })();
 </script>
@@ -883,7 +883,12 @@ body.con-barra .wa{bottom:72px}
 .prod{
   --oro: var(--acento);
   --oro-osc: color-mix(in srgb, var(--acento) 72%, #000);
+  /* 17-12 James: "las estrellas siempre del producto tienen que ir en dorado... las estrellas son doradas siempre".
+     Las estrellas NO siguen el acento del producto: dorado de la marca (#D8A52E, el GROUP del logo) en todas las fichas. */
+  --estrella: #D8A52E;
 }
+.prod .estrellas svg, .prod .rsc .est svg, .prod .ficha .nota svg.on, .prod .nota .est svg.on { fill: var(--estrella); }
+.prod .rese-nota .est, .prod .rsn .est { color: var(--estrella); }
 /* La etiqueta del ultimo pack pinta el fondo con --oro, que aqui ya es el
    acento del producto. Traia la letra negra fija: sobre el dorado se leia,
    pero sobre un acento oscuro (el azul de la antena) quedaba negro sobre
@@ -1213,7 +1218,7 @@ window.jayePixel = (function () {
     </div>
   </footer>
 
-<script src="productos.js?v=135"></script>
+<script src="productos.js?v=137"></script>
 <script src="chile-regiones.js?v=2"></script>
 <script src="resenas.js?v=31"></script>
 <script src="efectos.js?v=4"></script>
@@ -1233,7 +1238,7 @@ window.jayePixel = (function () {
    ['ampolleta', 'ampolleta.js?v=6'], ['tabletas', 'tabletas.js?v=6'], ['neocell', 'neocell.js?v=12'], ['dexe', 'dexe.js?v=5'],
    ['sopapo', 'sopapo.js?v=8'], ['lentes', 'lentes.js?v=1'], ['nerve', 'nerve.js?v=9'], ['clorofila', 'clorofila.js?v=24'],
    ['lymphoria', 'lymphoria.js?v=24'], ['antena', 'antena.js?v=9'], ['cargador', 'cargador.js?v=24'], ['guirnalda', 'guirnalda.js?v=31'],
-   ['foco', 'foco.js?v=21'], ['mascara', 'mascara.js?v=3'], ['balsamo', 'balsamo.js?v=2'], ['proyector', 'proyector.js?v=3'], ['pelador', 'pelador.js?v=10'], ['cuchillo', 'cuchillo.js?v=2']
+   ['foco', 'foco.js?v=21'], ['mascara', 'mascara.js?v=3'], ['balsamo', 'balsamo.js?v=2'], ['proyector', 'proyector.js?v=3'], ['pelador', 'pelador.js?v=10'], ['cuchillo', 'cuchillo.js?v=5']
   ].forEach(function (x) { if (!solo || x[0] === P) document.write('<script src="' + x[1] + '"><\/script>'); });
 })();
 </script>

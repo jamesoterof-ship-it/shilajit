@@ -898,7 +898,7 @@ window.PRODUCTOS = [
     foto: 'img/prod-cuchillo.webp?v=1',
     fotos: ['img/prod-cuchillo.webp?v=1', 'img/prod-cuchillo-2.webp?v=1', 'img/prod-cuchillo-3.webp?v=1'],
     fotosResenas: ['img/resenas-cuchillo/rtk1.webp?v=1', 'img/resenas-cuchillo/rtk2.webp?v=1', 'img/resenas-cuchillo/rtk3.webp?v=1', 'img/resenas-cuchillo/rtk4.webp?v=1', 'img/resenas-cuchillo/rtk5.webp?v=1'],
-    acento: '#A16207',   /* dorado Accent/CTA de la corrida 249 */
+    acento: '#A16207',   /* dorado de la opción 249 (James 17-12: "es dorado, combina con dorado"; el rosado no le gustó) */
     desc: 'Un cuchillo de hoja fina de acero, con grabado, que se atornilla dentro de un tubo de acero. El tubo es el mango cuando cortas y la funda cuando lo guardas: cerrado queda como un lápiz y el filo no queda a la vista.\n\nSirve para la cocina de todos los días y para el asado: tomate, cebolla, papas, fruta, carne o pollo.\n\nPagas en efectivo cuando te llega, y el envío es gratis.',
     puntos: [
       'Hoja fina de acero con grabado',
