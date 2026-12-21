@@ -46,9 +46,11 @@
     var total = res.length;
     var nota = total ? (res.reduce(function (a, r) { return a + (+r.estrellas || 5); }, 0) / total).toFixed(1).replace('.', ',') : '';
     var uno = p.packs[0].precio;
-    return '<section class="cm-heroe" data-sec="heroe:titular-gigante" aria-labelledby="cm-h1">' +
+    /* 21-12 James: "te hace falta la imagen del héroe" → héroe partido: título grande + el kit solo y grande (en celular, uno sobre otro) */
+    return '<section class="cm-heroe" data-sec="heroe:partido" aria-labelledby="cm-h1">' +
       '<div class="cm-heroe__fondo" aria-hidden="true"><i></i><i></i><i></i></div>' +
       '<div class="cm-heroe__in">' +
+        '<figure class="cm-heroe__foto"><img src="img/prod-cuaderno.webp?v=1" alt="Kit del cuaderno mágico: 4 cuadernos con espiral, el lápiz mágico y los repuestos de tinta" width="1000" height="1000" fetchpriority="high"></figure>' +
         (total ? '<a class="cm-nota" href="#resenas"><span class="cm-estr" aria-hidden="true">' + ICO.estrella + ICO.estrella + ICO.estrella + ICO.estrella + ICO.estrella + '</span>' +
           '<b>' + nota + '</b>&nbsp;· ' + total + ' opiniones</a>' : '') +
         '<p class="cm-kicker">Kit de 4 cuadernos · desde los 3 años</p>' +

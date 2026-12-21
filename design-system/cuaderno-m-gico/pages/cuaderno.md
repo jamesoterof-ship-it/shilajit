@@ -43,7 +43,7 @@
 ## Plano de composición
 
 - Patrón: #21 Before-After Transformation · País: CL · páginas vivas comparadas: 24
-- Héroe: titular-gigante — titular tipográfico enorme; el producto aparece al bajar
+- Héroe: partido — titular grande y la foto del kit; en celular una sobre otra (21-12, James: "te hace falta la imagen del héroe"; antes titular-gigante sin foto)
 - Secciones propias, en este orden (cada <section> lleva data-sec="<nombre>:<forma>"):
 -   1. La transformación — antes-despues: la misma escena partida en dos
 -   2. Cómo funciona — linea-tiempo: hitos sobre una línea vertical
@@ -60,8 +60,8 @@
   "id": 21,
   "nombre": "Before-After Transformation"
  },
- "heroe": "titular-gigante",
- "heroe_desc": "titular tipográfico enorme; el producto aparece al bajar",
+ "heroe": "partido",
+ "heroe_desc": "titular grande + foto del kit; en celular una sobre otra (cambio pedido por James 21-12: 'te hace falta la imagen del héroe, ¿cómo vas a hacer una página sin imagen de héroe?')",
  "secciones": [
   {
    "n": 1,
