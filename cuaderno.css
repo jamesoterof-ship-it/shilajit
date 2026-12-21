@@ -46,13 +46,14 @@ body.p-cuaderno #prod { background: var(--cm-fondo); }
 .cm-heroe__in > .cm-heroe__sub { grid-area: sub; }
 .cm-heroe__in > .cm-heroe__accion { grid-area: accion; }
 .cm-heroe__in > .cm-datos { grid-area: datos; width: 100%; }
-.cm-heroe__foto { grid-area: foto; position: relative; margin: 0 0 18px; width: 100%; max-width: 520px; border-radius: 28px; overflow: hidden;
-  background: #FFFFFF; box-shadow: var(--cm-capas); border: 1px solid rgba(255, 255, 255, 0.85); }
-.cm-heroe__foto img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+/* James 21-12: "tienes que conservar siempre los mismos tamaños" → igual que los héroes de Chile (organizador, nerve…):
+   foto vertical 1024x1536 (2:3), de borde a borde, sin esquinas ni marco, pegada al encabezado */
+.cm-heroe__foto { grid-area: foto; position: relative; margin: 0 -20px 18px; width: calc(100% + 40px); max-width: none; }
+.cm-heroe__foto img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; }
 @media (min-width: 900px) {
   .cm-heroe__in { grid-template-columns: 1.1fr 0.9fr; column-gap: 48px; text-align: left; justify-items: start; align-items: center;
     grid-template-areas: "nota foto" "kicker foto" "titulo foto" "sub foto" "accion foto" "datos datos"; }
-  .cm-heroe__foto { margin: 0; max-width: none; align-self: center; }
+  .cm-heroe__foto { margin: 0; width: 100%; align-self: center; }
   .p-cuaderno .cm-h1, .cm-h1 { font-size: clamp(64px, 7.5vw, 112px); }
   .cm-heroe__sub { margin-left: 0; }
   .cm-heroe__accion { justify-content: flex-start; }
@@ -149,8 +150,9 @@ body.p-cuaderno #prod { background: var(--cm-fondo); }
 
 /* ---------- celular ---------- */
 @media (max-width: 760px) {
-  .cm-heroe { padding: 14px 0 40px; }
+  .cm-heroe { padding: 0 0 40px; }
   .cm-heroe__in { padding: 0 14px; }
+  .cm-heroe__foto { margin: 0 -14px 18px; width: calc(100% + 28px); }
   .cm-heroe__sub { font-size: 17px; }
   .cm-heroe__accion .cm-btn { width: 100%; }
   .cm-datos { grid-template-columns: 1fr; gap: 8px; }

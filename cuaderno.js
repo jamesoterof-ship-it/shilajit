@@ -50,7 +50,7 @@
     return '<section class="cm-heroe" data-sec="heroe:partido" aria-labelledby="cm-h1">' +
       '<div class="cm-heroe__fondo" aria-hidden="true"><i></i><i></i><i></i></div>' +
       '<div class="cm-heroe__in">' +
-        '<figure class="cm-heroe__foto"><img src="img/prod-cuaderno.webp?v=1" alt="Kit del cuaderno mágico: 4 cuadernos con espiral, el lápiz mágico y los repuestos de tinta" width="1000" height="1000" fetchpriority="high"></figure>' +
+        '<figure class="cm-heroe__foto"><img src="img/cua-heroe.webp?v=1" alt="Kit del cuaderno mágico: 4 cuadernos con espiral, el lápiz mágico y los repuestos de tinta" width="1024" height="1536" fetchpriority="high"></figure>' +
         (total ? '<a class="cm-nota" href="#resenas"><span class="cm-estr" aria-hidden="true">' + ICO.estrella + ICO.estrella + ICO.estrella + ICO.estrella + ICO.estrella + '</span>' +
           '<b>' + nota + '</b>&nbsp;· ' + total + ' opiniones</a>' : '') +
         '<p class="cm-kicker">Kit de 4 cuadernos · desde los 3 años</p>' +
