@@ -916,6 +916,101 @@ window.PRODUCTOS = [
     popular: 1,
   },
   {
+    /* 21-12-2026 · CUADERNO MÁGICO CHILE (Dropi CL 27301 "Set cuaderno Español caligrafia montesso", Zaga, costo $2.900,
+       stock 1.930 el 21-12). Es el kit de 4 cuadernos que se vende en España y Portugal, pero la edición de Chile trae OTRAS
+       portadas ("Cuaderno mágico de Práctica reutilizable") y NO trae el agarre morado: no se usa ninguna imagen de España.
+       Lo que confirma Zaga: edad 3+, caligrafía, números y trazos, espiral de doble anillo, repuestos de tinta (su texto dice
+       10, la foto muestra 5: por eso NO se dice cuántos). Zaga NO da el tiempo en que se borra la tinta: no se dice "15-20 min".
+       Escalera aprobada por James 21-12 ("dale avanza"): 1 kit 18.990 · 2 kits 26.990 · 3 kits 32.990, bajo Me lo merezco
+       19.990 (el más barato de 7 en la Biblioteca de Meta CL, 21-12). Tachado = +30 % (regla del organizador), a la centena.
+       Diseño (cuaderno.css/.js): skill ui-ux-pro-max del 21-12, plano #21 Antes y después · héroe titular gigante, aprobado
+       por James ("Sí, dale con eso, créalo con eso y lo vamos revisando"). Imágenes: IA con la foto de Zaga (CREATIVOS_CUADERNO_CL). */
+    id: 'cuaderno', unidad: 'kit', promo: 2, promoAntesDelPack: true,
+    /* Reseñas: REALES de Falabella Chile y Perú (Bazaarvoice) de kits de cuadernos mágicos reutilizables iguales (Sank Magic y
+       sets de 4), con el nombre de cada comprador y el texto tal cual. Script: _kn_scratch/cuaderno_fal/. NINGUNA escrita por nosotros.
+       La única foto es la de Diana (mano trazando en los surcos, sin portada a la vista): las otras muestran la edición en inglés. */
+    resenasRotulo: 'Lo que dicen quienes ya compraron cuadernos mágicos',
+    resenasFuente: 'Opiniones reales, tal como las escribieron, de compradores de kits de cuadernos mágicos reutilizables en Falabella Chile y Perú.',
+    resenasMas: 'Más opiniones de mamás, papás y abuelos',
+    resenasReales: [
+      { nombre: "Myriam", comuna: '', fecha: "27 jul 2026", estrellas: 5, texto: "son libros muy educativos y hermosos diseño para niños" },
+      { nombre: "Dahiana", comuna: '', fecha: "11 may 2026", estrellas: 5, texto: "Son super bellos traen todo lo que un niño necesita para aprender a leer a sumar y de forma didáctica" },
+      { nombre: "Juvenal", comuna: '', fecha: "12 ago 2023", estrellas: 5, texto: "Muy buena, mi nietecita está aprendiendo super bien" },
+      { nombre: "Diana", comuna: '', fecha: "16 dic 2022", estrellas: 5, foto: 'img/resenas-cuaderno/rf1.webp?v=1', texto: "Los cuadernos están perfectos, tamaño ideal , mi hija practica su caligrafía una y otra vez , además el lápiz mágico viene con repuesto" },
+      { nombre: "Milagros", comuna: '', fecha: "10 ago 2024", estrellas: 5, texto: "El producto es reutilizable, me sorprendió a los minutos ya no estaba lo que escribieron, es de buena calidad para su precio muy recomendable" },
+      { nombre: "Isabel", comuna: '', fecha: "27 jun 2023", estrellas: 5, texto: "Muy buena experiencia,me gusto mucho el producto tal cual vomo aparece en la descripcion muy buen acalidad ." },
+      { nombre: "Daniel", comuna: '', fecha: "7 jun 2023", estrellas: 5, texto: "Buen producto, igual a la foto y mejor calidad de lo que aparenta, muy útil para los niños" },
+      { nombre: "Sondy", comuna: '', fecha: "5 jun 2023", estrellas: 5, texto: "Es igual de la foto y es de buena calidad" },
+      { nombre: "Viviana", comuna: '', fecha: "28 mar 2023", estrellas: 5, texto: "Se lo compré a mi hija y a ella le encantó es igual ala de la foto y el material es genial 😃" },
+      { nombre: "Jose", comuna: '', fecha: "28 mar 2023", estrellas: 5, texto: "Si es cómo la foto mostrada en la página" },
+      { nombre: "Pazz", comuna: '', fecha: "24 feb 2023", estrellas: 5, texto: "Libro de buena calidad, corresponde a la foto." },
+      { nombre: "Lorena", comuna: '', fecha: "1 feb 2023", estrellas: 5, texto: "Si, el tamaño corresponde a las fotos y muy didácticos" },
+      { nombre: "Miguel", comuna: '', fecha: "28 ene 2023", estrellas: 5, texto: "Es igual a la foto, es de muy buena calidad, el tamaño es igual. Es muy práctico para los niños." },
+      { nombre: "Sardy", comuna: '', fecha: "28 dic 2022", estrellas: 5, texto: "Tamaño ideal para  niños que están comenzando a escribir.  Bastante igual a la foto. Hasta ahora de buena calidad." },
+      { nombre: "Pamela", comuna: '', fecha: "27 dic 2022", estrellas: 5, texto: "Muy buena calidad el mismo que está en la página, mi hijo está feliz" },
+      { nombre: "Jose", comuna: '', fecha: "20 dic 2022", estrellas: 5, texto: "Excelente producto, muy didáctico." },
+      { nombre: "Barbara", comuna: '', fecha: "10 nov 2022", estrellas: 5, texto: "Material super didáctico muy entretenido ." },
+      { nombre: "Priscila", comuna: '', fecha: "8 jul 2022", estrellas: 5, texto: "igual como las fotos buena calidad y excelente para la enseñanza de los niños muy buen producto" },
+      { nombre: "Elizabeth", comuna: '', fecha: "25 abr 2026", estrellas: 5, texto: "Es muy bueno para niños que tienen problemas de aprendizaje. Los mantiene entretenido. Fácil para explicarle a los niños. Muy buen material" },
+      { nombre: "Javiera", comuna: '', fecha: "24 ago 2026", estrellas: 5, texto: "Tamaño adecuado para una niña pequeña. Contenidos variados" },
+      { nombre: "Paul", comuna: '', fecha: "28 sep 2023", estrellas: 5, texto: "Excelente producto, cumple con todas las funciones requeridas." },
+      { nombre: "Iris", comuna: '', fecha: "9 oct 2022", estrellas: 5, texto: "el tamaño es igual a la foto, la calidad es buena. cumple la función para la que lo compre" },
+      { nombre: "Diego", comuna: '', fecha: "27 mar 2026", estrellas: 5, texto: "Producto práctico para mejorar la escritura cumple con lo solicitado" },
+      { nombre: "Johannie", comuna: '', fecha: "13 oct 2026", estrellas: 5, texto: "Lo recomiendo" },
+      { nombre: "Jenny", comuna: '', fecha: "17 may 2023", estrellas: 5, texto: "Excelente 👍🏽" },
+      { nombre: "Cristino", comuna: '', fecha: "24 abr 2023", estrellas: 5, texto: "El producto muy buenoo exelente" },
+      { nombre: "Vanessa", comuna: '', fecha: "11 may 2026", estrellas: 5, texto: "Práctico y entretenido; pero sería bueno crear para niños de más edad" },
+      { nombre: "Damaso", comuna: '', fecha: "4 jun 2026", estrellas: 5, texto: "Practico" },
+      { nombre: "Marta", comuna: '', fecha: "1 jun 2026", estrellas: 5, texto: "Excelente" },
+      { nombre: "Jose", comuna: '', fecha: "20 dic 2022", estrellas: 5, texto: "Buen producto" },
+    ],
+    preguntas: [
+      { q: '¿Para qué edad es?', a: 'Desde los 3 años. Los más chicos parten por los trazos y el dibujo; los más grandes practican letras y números.' },
+      { q: '¿Cómo funciona?', a: 'Las letras y los números vienen hundidos en el papel. El niño pasa el lápiz por dentro del surco y la misma hoja le guía la mano. La tinta del lápiz mágico desaparece sola a los minutos y la página queda lista para practicar otra vez.' },
+      { q: '¿Qué trae el kit?', a: '4 cuadernos de práctica con espiral, 1 lápiz mágico y repuestos de tinta.' },
+      { q: '¿Está en español?', a: 'Sí, es la edición en español.' },
+      { q: '¿Y cuando se acaba la tinta?', a: 'El kit trae repuestos: se saca el repuesto gastado del lápiz y se pone uno nuevo.' },
+      { q: '¿Por qué conviene el pack de 2?', a: 'Es el más elegido: uno para cada hijo, o uno para la casa y otro para regalar.' },
+    ],
+    formulaRotulo: 'Qué lo hace distinto',
+    formulaTitulo: 'La hoja guía la mano.',
+    formulaSub: 'Lo que tiene que un cuaderno normal no tiene.',
+    formula: [
+      ['pluma', 'Surcos en el papel', 'El lápiz entra en el surco y el trazo sale parejo.'],
+      ['agua', 'Tinta que desaparece', 'A los minutos la página queda limpia otra vez.'],
+      ['libro', '4 cuadernos', 'Caligrafía, números y trazos, desde los 3 años.'],
+      ['escudo', 'Espiral doble', 'Se abre plano sobre la mesa y aguanta el uso.'],
+    ],
+    comparaTitulo: '¿Por qué no un cuaderno normal?',
+    compara: [
+      'Un cuaderno normal se llena y se bota. Este vuelve a quedar en blanco solo.',
+      'Sin pantallas: el niño practica con papel y lápiz.',
+      'Cabe en la mochila: sirve en la casa, en el auto o donde los abuelos.',
+    ],
+    nombre: 'Cuaderno Mágico Reutilizable',
+    sub: 'Kit de 4 cuadernos con surcos + lápiz de tinta que desaparece',
+    categoria: 'Niños',
+    foto: 'img/prod-cuaderno.webp?v=1',
+    fotos: ['img/prod-cuaderno.webp?v=1', 'img/cua-escena.webp?v=1', 'img/cua-paso1.webp?v=1'],
+    fotosResenas: ['img/resenas-cuaderno/rf1.webp?v=1'],
+    acento: '#0284C7',   /* celeste del plano de la skill (21-12), neutro para niño y niña (James: "no debe ser niña") */
+    desc: 'El Cuaderno Mágico Reutilizable es un kit de 4 cuadernos de práctica con las letras, los números y los trazos hundidos en el papel. El niño pasa el lápiz por dentro del surco y la misma hoja le guía la mano. La tinta del lápiz mágico desaparece sola a los minutos, así que el mismo cuaderno sirve para practicar una y otra vez.\n\nTrae 4 cuadernos con espiral doble, 1 lápiz mágico y repuestos de tinta. Desde los 3 años.\n\nPagas en efectivo cuando te llega, y el envío es gratis.',
+    puntos: [
+      '4 cuadernos con letras, números y trazos en surco',
+      'La hoja guía la mano: el trazo sale parejo',
+      'La tinta desaparece sola: se usa una y otra vez',
+      'Lápiz mágico y repuestos de tinta incluidos',
+      'Desde los 3 años · sin pantallas',
+    ],
+    packs: [
+      /* 21-12 James ("dale avanza"): 18.990 / 26.990 / 32.990. Tachado = +30 %, redondeado a la centena */
+      { cant: 1, precio: 18990, antes: 24700, texto: '1 kit' },
+      { cant: 2, precio: 26990, antes: 35100, texto: '2 kits' },
+      { cant: 3, precio: 32990, antes: 42900, texto: '3 kits' },
+    ],
+    popular: 1,
+  },
+  {
     id: 'ducha', unidad: 'uno', promo: 2,
     fotosResenas: ['img/resenas-ducha/rd1.webp?v=1','img/resenas-ducha/rd2.webp?v=1','img/resenas-ducha/rd3.webp?v=1','img/resenas-ducha/rd4.webp?v=1'],
     antesDespues: 'img/prod-ducha-ba.webp?v=1',
@@ -2489,4 +2584,5 @@ window.PRECIOS_APROBADOS = [
   19990, 27990, 34990,   /* pelador multiuso 3 en 1 200489 (pack x2): 1 · 2 · 3 packs, bajo ANVI 20.990 y SmartShip/Trendo 22.990 (James, 11-12) */
   19500, 27990, 34990,   /* proyector navideño LED 187712: 1 · 2 · 3, bajo Kikora/Nochebuena 19.990 y Anugus 2 x 29.990 (James, 05-11) */
   19990, 26990, 31990,   /* cuchillo de chef fino 111820: 1 · 2 · 3 cuchillos (James, 16-12) */
+  18990, 26990, 32990,   /* cuaderno mágico 27301 (Zaga): 1 · 2 · 3 kits, bajo Me lo merezco 19.990 (James, 21-12) */
 ];
