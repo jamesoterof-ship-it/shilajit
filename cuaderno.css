@@ -39,7 +39,7 @@ body.p-cuaderno #prod { background: var(--cm-fondo); }
 .cm-heroe__fondo i:nth-child(3) { width: 220px; height: 220px; left: 35%; bottom: -100px; background: rgba(2, 132, 199, 0.18); }
 /* héroe partido (James 21-12: "te hace falta la imagen del héroe"): en celular título → kit → texto; en computador texto a la izquierda y kit a la derecha */
 .cm-heroe__in { max-width: 1200px; margin: 0 auto; padding: 0 20px; text-align: center; display: grid; grid-template-columns: 1fr;
-  grid-template-areas: "foto" "nota" "kicker" "titulo" "sub" "accion" "datos"; justify-items: center; }   /* James 21-12: "tiene que ser arriba" */
+  grid-template-areas: "nota" "foto" "kicker" "titulo" "sub" "accion" "datos"; justify-items: center; }   /* James 21-12: foto "tiene que ser arriba" y "estas estrellas deben ir arriba del héroe" */
 .cm-heroe__in > .cm-nota { grid-area: nota; }
 .cm-heroe__in > .cm-kicker { grid-area: kicker; }
 .cm-heroe__in > .cm-h1 { grid-area: titulo; }
@@ -150,7 +150,8 @@ body.p-cuaderno #prod { background: var(--cm-fondo); }
 
 /* ---------- celular ---------- */
 @media (max-width: 760px) {
-  .cm-heroe { padding: 0 0 40px; }
+  .cm-heroe { padding: 12px 0 40px; }
+  .cm-heroe__in > .cm-nota { margin-bottom: 12px; }
   .cm-heroe__in { padding: 0 14px; }
   .cm-heroe__foto { margin: 0 -14px 18px; width: calc(100% + 28px); }
   .cm-heroe__sub { font-size: 17px; }
