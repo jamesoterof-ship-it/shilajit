@@ -43,7 +43,8 @@
   /* ---------- 0 · héroe: titular gigante (las letras se "trazan" como en el surco) ---------- */
   function heroe(p) {
     var res = p.resenasReales || [];
-    var total = res.length;
+    /* 22-12 James: el número de arriba y el de abajo tienen que ser el MISMO → el total de resenasResumen, igual que la sección de reseñas */
+    var total = p.resenasResumen ? p.resenasResumen.total : res.length;
     /* 22-12: la nota es la de TODAS las calificaciones (resenasResumen), no el promedio de las que se muestran */
     var nota = p.resenasResumen ? p.resenasResumen.nota.toFixed(1).replace('.', ',') : (total ? (res.reduce(function (a, r) { return a + (+r.estrellas || 5); }, 0) / total).toFixed(1).replace('.', ',') : '');
     var uno = p.packs[0].precio;
@@ -53,7 +54,7 @@
       '<div class="cm-heroe__in">' +
         '<figure class="cm-heroe__foto"><img src="img/cua-heroe.webp?v=2" alt="Kit del cuaderno mágico: 4 cuadernos con espiral, el lápiz mágico y los repuestos de tinta" width="1024" height="1536" fetchpriority="high"></figure>' +
         (total ? '<a class="cm-nota" href="#resenas"><span class="cm-estr" aria-hidden="true">' + ICO.estrella + ICO.estrella + ICO.estrella + ICO.estrella + ICO.estrella + '</span>' +
-          '<b>' + nota + '</b>&nbsp;· ' + total + ' opiniones</a>' : '') +
+          '<b>' + nota + '</b>&nbsp;· ' + total + (p.resenasResumen ? ' calificaciones' : ' opiniones') + '</a>' : '') +
         '<p class="cm-kicker">Kit de 4 cuadernos · desde los 3 años</p>' +
         '<h1 class="cm-h1" id="cm-h1">' +
           '<span class="cm-traza" data-t="Escribe.">Escribe.</span> ' +
@@ -133,12 +134,12 @@
 
   /* ---------- 3 · resultados: números grandes con su rótulo ---------- */
   function cifras(p) {
-    var total = (p.resenasReales || []).length;
+    var total = p.resenasResumen ? p.resenasResumen.total : (p.resenasReales || []).length;
     var C = [
       ['4', 'cuadernos en el kit', 'caligrafía, números y trazos'],
       ['3+', 'años', 'desde preescolar'],
       ['0', 'pantallas', 'papel y lápiz de verdad'],
-      [String(total), 'opiniones reales', 'de mamás, papás y abuelos']
+      [String(total), 'calificaciones', 'reales, de compradores']
     ];
     return '<section class="cm-sec cm-cifras" id="cm-cifras" data-sec="resultados:cifras" aria-labelledby="cm-h2c">' +
       '<div class="cm-in">' +
