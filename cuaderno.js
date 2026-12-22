@@ -44,7 +44,8 @@
   function heroe(p) {
     var res = p.resenasReales || [];
     var total = res.length;
-    var nota = total ? (res.reduce(function (a, r) { return a + (+r.estrellas || 5); }, 0) / total).toFixed(1).replace('.', ',') : '';
+    /* 22-12: la nota es la de TODAS las calificaciones (resenasResumen), no el promedio de las que se muestran */
+    var nota = p.resenasResumen ? p.resenasResumen.nota.toFixed(1).replace('.', ',') : (total ? (res.reduce(function (a, r) { return a + (+r.estrellas || 5); }, 0) / total).toFixed(1).replace('.', ',') : '');
     var uno = p.packs[0].precio;
     /* 21-12 James: "te hace falta la imagen del héroe" → héroe partido: título grande + el kit solo y grande (en celular, uno sobre otro) */
     return '<section class="cm-heroe" data-sec="heroe:partido" aria-labelledby="cm-h1">' +
@@ -111,7 +112,7 @@
         '<figure class="cm-video">' +
           '<video autoplay muted loop playsinline preload="metadata" poster="img/cua-poster.webp?v=1" width="540" height="960" aria-label="Video real: la tinta entra en el surco de las letras y los números">' +
             '<source src="img/cuaderno-ficha.mp4?v=1" type="video/mp4"></video>' +
-          '<figcaption>Video real del cuaderno</figcaption>' +
+          '<figcaption>Video real de un cuaderno mágico</figcaption>' +
         '</figure>' +
         '<ol class="cm-hitos">' +
           '<li class="cm-hitos__eje" aria-hidden="true"><i></i></li>' +
