@@ -50,7 +50,7 @@
     return '<section class="cm-heroe" data-sec="heroe:partido" aria-labelledby="cm-h1">' +
       '<div class="cm-heroe__fondo" aria-hidden="true"><i></i><i></i><i></i></div>' +
       '<div class="cm-heroe__in">' +
-        '<figure class="cm-heroe__foto"><img src="img/cua-heroe.webp?v=1" alt="Kit del cuaderno mágico: 4 cuadernos con espiral, el lápiz mágico y los repuestos de tinta" width="1024" height="1536" fetchpriority="high"></figure>' +
+        '<figure class="cm-heroe__foto"><img src="img/cua-heroe.webp?v=2" alt="Kit del cuaderno mágico: 4 cuadernos con espiral, el lápiz mágico y los repuestos de tinta" width="1024" height="1536" fetchpriority="high"></figure>' +
         (total ? '<a class="cm-nota" href="#resenas"><span class="cm-estr" aria-hidden="true">' + ICO.estrella + ICO.estrella + ICO.estrella + ICO.estrella + ICO.estrella + '</span>' +
           '<b>' + nota + '</b>&nbsp;· ' + total + ' opiniones</a>' : '') +
         '<p class="cm-kicker">Kit de 4 cuadernos · desde los 3 años</p>' +
@@ -106,6 +106,13 @@
       '<div class="cm-in">' +
         '<p class="cm-rot"><b aria-hidden="true">02</b>Cómo funciona</p>' +
         '<h2 class="cm-h2" id="cm-h2b">Tres pasos, y vuelta a empezar.</h2>' +
+        /* James 21-12: "¿dónde está el video de la página?" — video REAL de TikTok (7693676261876485396): una mano repasando
+           el alfabeto, los números y las formas con el lápiz negro, sin agarre ni letreros; 20 s, sin audio, sin marca de agua */
+        '<figure class="cm-video">' +
+          '<video autoplay muted loop playsinline preload="metadata" poster="img/cua-poster.webp?v=1" width="540" height="960" aria-label="Video real: la tinta entra en el surco de las letras y los números">' +
+            '<source src="img/cuaderno-ficha.mp4?v=1" type="video/mp4"></video>' +
+          '<figcaption>Video real del cuaderno</figcaption>' +
+        '</figure>' +
         '<ol class="cm-hitos">' +
           '<li class="cm-hitos__eje" aria-hidden="true"><i></i></li>' +
           HITOS.map(function (h) {

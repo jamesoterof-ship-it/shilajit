@@ -110,6 +110,11 @@ body.p-cuaderno #prod { background: var(--cm-fondo); }
 
 /* ---------- 2 · línea de tiempo ---------- */
 .cm-linea { background: linear-gradient(180deg, var(--cm-fondo), var(--cm-borde)); }
+/* video real (James 21-12: el video no se borra nunca de una página) */
+.cm-video { margin: 0 auto 34px; max-width: 420px; border-radius: 24px; overflow: hidden; background: #0F172A; box-shadow: var(--cm-capas); position: relative; }
+.cm-video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; }
+.cm-video figcaption { position: absolute; left: 12px; bottom: 12px; background: rgba(15, 23, 42, 0.72); color: #FFFFFF;
+  font-size: 12px; font-weight: 700; padding: 6px 10px; border-radius: 999px; }
 .cm-hitos { position: relative; list-style: none; margin: 0; padding: 0 0 0 64px; }
 .cm-hitos__eje { position: absolute; left: 23px; top: 10px; bottom: 10px; width: 4px; border-radius: 4px; background: rgba(2, 132, 199, 0.15); }
 .cm-hitos__eje i { display: block; width: 100%; height: 100%; border-radius: 4px; background: linear-gradient(180deg, var(--cm-prim), var(--cm-sec)); transform-origin: top; transform: scaleY(1); }
