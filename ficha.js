@@ -41,7 +41,8 @@
     return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); };
   var pesos = function (n) { return '$' + Number(n).toLocaleString('es-CL'); };
   var ESTRELLA = '<svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.6.7-4.9 4.5 1.4 6.5L12 16.7 6 20l1.4-6.5L2.5 9l6.6-.7z"/></svg>';
-  var estrellas = function (n) { var s = ''; for (var i = 0; i < 5; i++) s += ESTRELLA; return '<span class="est">' + s + '</span>'; };
+  /* 22-12: con p.estrellasExactas (hidrolavadora) la opinión de 4 estrellas se ve con 4 doradas y 1 apagada. Sin ese campo, todo queda igual. */
+  var estrellas = function (n, exactas) { var s = ''; for (var i = 0; i < 5; i++) s += exactas && i >= n ? ESTRELLA.replace('<svg ', '<svg style="opacity:.22" ') : ESTRELLA; return '<span class="est">' + s + '</span>'; };
 
   /* de que anuncio vino: el ?cmp se guarda para poder atribuir la venta.
      Vivia solo en app.js (landings viejas) y la tienda no lo cargaba. */
@@ -488,7 +489,7 @@
       + '<span class="quien">' + esc(r.nombre)
       + '<i class="verif">✓ Verificado</i>'
       + '<small>' + esc(r.comuna ? r.comuna + ' · ' + (r.fecha || '') : (r.fecha || '')) + '</small></span>'
-      + estrellas(r.estrellas) + '</div>'
+      + estrellas(r.estrellas, p.estrellasExactas) + '</div>'
       + '<p>' + esc(r.texto) + '</p>'
       + (r.foto ? '<img class="rfoto" src="' + esc(r.foto) + '" alt="" loading="lazy" onerror="this.remove()">' : '')
       + '</article>';

@@ -1,0 +1,140 @@
+/* ============================================================
+   HIDROLAVADORA INALÁMBRICA · Chile · Dropi 186596 (CompraFacil) · v1 22-12-2026
+   Plano de la skill ui-ux-pro-max del 22-12 (corrida 261), aprobado por James ("dale"):
+   Video-First Hero · Glassmorphism (vidrio con desenfoque, borde blanco fino, reflejo de luz) ·
+   azul #1E40AF / #3B82F6 · botón verde #16A34A con letra negra · fondo #EFF6FF · Abril Fatface / Merriweather.
+   Encabezado y pie NO se tocan. Estrellas: dorado de la tienda (--estrella). La ficha común conserva su estilo.
+   ============================================================ */
+.p-hidrolavadora {
+  --hl-prim: #1E40AF; --hl-sec: #3B82F6; --hl-boton: #16A34A; --hl-sobre-boton: #000000;
+  --hl-fondo: #EFF6FF; --hl-tinta: #1E3A8A; --hl-carta: #FFFFFF; --hl-suave: #E9EFF5; --hl-txt2: #475569; --hl-borde: #BFDBFE;
+  --hl-titulo: 'Abril Fatface', Georgia, serif;
+  --hl-texto: 'Merriweather', Georgia, serif;
+  --hl-sombra: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --hl-sombra-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+}
+body.p-hidrolavadora #prod { background: var(--hl-fondo); }
+.hl-heroe, .hl-sec { font-family: var(--hl-texto); color: var(--hl-tinta); }
+.hl-in { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+/* ---------- vidrio: desenfoque, borde fino y reflejo ---------- */
+.hl-vidrio { position: relative; overflow: hidden; border-radius: 16px;
+  background: rgba(30, 58, 138, 0.46); border: 1px solid rgba(255, 255, 255, 0.2);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: var(--hl-sombra-xl); }
+.hl-vidrio::after { content: ''; position: absolute; inset: 0; pointer-events: none; transform: translateX(-120%);
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.28) 50%, transparent 65%); }
+.hl-listo .hl-vidrio::after { animation: hl-reflejo 6s ease-in-out 1.2s infinite; }
+@keyframes hl-reflejo { 0%, 60% { transform: translateX(-120%); } 85%, 100% { transform: translateX(120%); } }
+
+/* ---------- botones ---------- */
+.hl-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 12px 24px;
+  border-radius: 8px; font: 700 16px/1.2 var(--hl-texto); text-decoration: none; cursor: pointer;
+  background: var(--hl-boton); color: var(--hl-sobre-boton); box-shadow: var(--hl-sombra); transition: opacity .2s ease, transform .2s ease; }
+.hl-btn:hover { opacity: .9; transform: translateY(-1px); }
+.hl-btn:focus-visible, .hl-pausa:focus-visible, .hl-nota:focus-visible { outline: 3px solid var(--hl-prim); outline-offset: 3px; }
+.hl-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- 0 · héroe: video de fondo y titular encima ---------- */
+.hl-heroe { position: relative; background: var(--hl-fondo); }
+.hl-nota { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 16px; text-decoration: none;
+  color: var(--hl-tinta); font-size: 15px; }
+.hl-estr { display: inline-flex; gap: 1px; }
+.hl-estr svg { width: 18px; height: 18px; fill: var(--estrella); stroke: none; }
+.hl-cine { position: relative; overflow: hidden; isolation: isolate; background: var(--hl-tinta); }
+.hl-cine__cuadro { position: relative; margin: 0; width: 100%; }
+.hl-cine__cuadro img, .hl-cine__cuadro video { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; }
+.hl-cine__cuadro video { position: absolute; inset: 0; height: 100%; opacity: 0; transition: opacity .8s ease; }
+.hl-cine__cuadro video.hl-corre { opacity: 1; }
+.hl-cine__sombra { position: absolute; inset: 45% 0 0; pointer-events: none; background: linear-gradient(180deg, rgba(30, 58, 138, 0), rgba(30, 58, 138, 0.55)); }
+.hl-cine__panel { position: absolute; left: 12px; right: 12px; bottom: 12px; padding: 16px; color: #FFFFFF; }
+.p-hidrolavadora .hl-h1, .hl-h1 { margin: 0 0 14px; font: 400 clamp(25px, 7.7vw, 40px)/1.08 var(--hl-titulo); letter-spacing: 0; text-transform: none; color: #FFFFFF;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35); }
+.hl-h1 span { display: block; overflow: hidden; }
+.hl-h1 i { display: block; font-style: normal; padding-bottom: .16em; }
+.hl-cine__panel .hl-btn { width: 100%; }
+.hl-pausa { position: absolute; top: 12px; right: 12px; z-index: 2; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; cursor: pointer;
+  color: #FFFFFF; background: rgba(30, 58, 138, 0.5); border: 1px solid rgba(255, 255, 255, 0.35); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.hl-pausa[hidden] { display: none; }
+.hl-pausa svg { width: 18px; height: 18px; fill: currentColor; }
+.hl-pausa .hl-play, .hl-pausa[aria-pressed="true"] .hl-stop { display: none; }
+.hl-pausa[aria-pressed="true"] .hl-play { display: block; }
+.hl-bajada { padding: 22px 20px 26px; max-width: 760px; margin: 0 auto; text-align: center; }
+.hl-bajada p { margin: 0; font-size: 17px; line-height: 1.7; color: var(--hl-txt2); }
+.hl-datos { list-style: none; margin: 18px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; }
+.hl-datos li { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: var(--hl-tinta); }
+.hl-datos svg { width: 20px; height: 20px; fill: none; stroke: var(--hl-prim); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- secciones propias ---------- */
+.hl-sec { padding: 48px 0; }
+.p-hidrolavadora .hl-h2, .hl-h2 { margin: 0 0 26px; font: 400 clamp(30px, 5.4vw, 48px)/1.12 var(--hl-titulo); letter-spacing: 0; text-transform: none; color: var(--hl-tinta); max-width: 780px; }
+
+/* ---------- 1 · beneficios sobre el video: números grandes en vidrio ---------- */
+.hl-cifras { position: relative; overflow: hidden; isolation: isolate; color: #FFFFFF; }
+.hl-cifras__fondo { position: absolute; inset: -30px; z-index: -1; background: url("img/hid-auto.webp?v=1") center / cover; filter: blur(12px) saturate(1.1); }
+.hl-cifras::before { content: ''; position: absolute; inset: 0; z-index: -1; background: rgba(30, 64, 175, 0.55); }
+.p-hidrolavadora .hl-cifras .hl-h2, .hl-cifras .hl-h2 { color: #FFFFFF; }
+.hl-fila { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 0; }
+.hl-cifra { padding: 24px 18px; text-align: center; }
+.hl-cifra dt { margin: 0; }
+.hl-cifra__n { display: block; font: 400 clamp(64px, 11vw, 112px)/1 var(--hl-titulo); color: #FFFFFF; }
+.hl-cifra__r { display: block; margin-top: 8px; font-size: 18px; font-weight: 700; line-height: 1.35; }
+.hl-cifra dd { margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: #FFFFFF; }
+
+/* ---------- 2 · beneficios: tarjetas con foto que se "lava" ---------- */
+.hl-tarjetas { background: var(--hl-fondo); }
+.hl-grilla { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.hl-tarjeta { overflow: hidden; border-radius: 12px; background: var(--hl-carta); border: 1px solid var(--hl-borde); box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); transition: box-shadow .2s ease, transform .2s ease; }
+.hl-tarjeta:hover { box-shadow: var(--hl-sombra); transform: translateY(-2px); }
+.hl-foto { --hl-lava: 101%; position: relative; overflow: hidden; }
+.hl-foto img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+/* el velo de polvo se corre con el chorro: es un efecto de entrada, no un antes y después */
+.hl-foto::after { content: ''; position: absolute; inset: 0 0 0 var(--hl-lava); border-left: 3px solid rgba(255, 255, 255, 0.9);
+  background: rgba(233, 239, 245, 0.35); -webkit-backdrop-filter: blur(9px) sepia(.45); backdrop-filter: blur(9px) sepia(.45); }
+.hl-tarjeta__txt { padding: 18px 18px 22px; }
+.p-hidrolavadora .hl-h3, .hl-h3 { margin: 0 0 8px; font: 400 23px/1.2 var(--hl-titulo); letter-spacing: 0; text-transform: none; color: var(--hl-tinta); }
+.hl-tarjeta__txt p { margin: 0; font-size: 15px; line-height: 1.65; color: var(--hl-txt2); }
+
+/* ---------- 3 · cierre ---------- */
+.hl-cierre { position: relative; overflow: hidden; isolation: isolate; padding: 0 0 1px; color: #FFFFFF; background: var(--hl-prim); }
+.hl-cierre__foto { margin: 0; }
+.hl-cierre__foto img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+.hl-cierre__panel { margin: -72px 12px 24px; padding: 24px 20px; }
+.p-hidrolavadora .hl-cierre .hl-h2, .hl-cierre .hl-h2 { color: #FFFFFF; margin-bottom: 12px; }
+.hl-cierre__panel p { margin: 0 0 16px; font-size: 16px; line-height: 1.65; color: #FFFFFF; }
+.hl-cierre__precio { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
+.hl-cierre__precio b { font: 400 46px/1 var(--hl-titulo); }
+.hl-cierre .hl-btn { width: 100%; }
+
+/* ---------- computador ---------- */
+@media (min-width: 900px) {
+  .hl-cine { height: 640px; }
+  .hl-cine::before { content: ''; position: absolute; inset: -40px; z-index: -1; background: url("img/hid-heroe.webp?v=1") center 60% / cover; filter: blur(26px) brightness(.8); }
+  .hl-cine__cuadro { position: absolute; top: 0; bottom: 0; right: max(20px, calc(50% - 580px)); width: 427px; }
+  .hl-cine__cuadro img { height: 640px; }
+  .hl-cine__sombra { display: none; }
+  .hl-cine__panel { left: max(20px, calc(50% - 580px)); right: auto; bottom: auto; top: 50%; translate: 0 -50%; width: min(620px, calc(100% - 520px)); padding: 40px; }
+  .p-hidrolavadora .hl-h1, .hl-h1 { font-size: clamp(40px, 4.4vw, 56px); margin-bottom: 26px; }
+  .hl-cine__panel .hl-btn, .hl-cierre .hl-btn { width: auto; }
+  .hl-pausa { right: calc(max(20px, calc(50% - 580px)) + 12px); }
+  .hl-sec { padding: 72px 0; }
+  .hl-cierre { padding: 0; }
+  .hl-cierre__foto { width: 58%; margin-left: auto; }   /* que se vean las DOS personas con las dos pistolas */
+  .hl-cierre__foto img { aspect-ratio: auto; height: 620px; object-position: 50% 40%; }
+  .hl-cierre__panel { position: absolute; margin: 0; top: 50%; translate: 0 -50%; left: max(20px, calc(50% - 580px)); width: 460px; padding: 36px; }
+}
+
+/* ---------- celular ---------- */
+@media (max-width: 760px) {
+  .hl-fila { grid-template-columns: 1fr; gap: 12px; }
+  .hl-cifra { padding: 18px 16px; }
+  .hl-cifra__n { font-size: 68px; }
+}
+@media (max-width: 1000px) { .hl-grilla { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) {
+  .hl-in { padding: 0 14px; }
+  .hl-grilla { gap: 12px; }
+  .hl-tarjeta__txt { padding: 14px 12px 18px; }
+  .p-hidrolavadora .hl-h3, .hl-h3 { font-size: 20px; }
+  .hl-tarjeta__txt p { font-size: 14px; line-height: 1.6; }
+}
+@media (prefers-reduced-motion: reduce) { .hl-btn, .hl-tarjeta { transition: none; } .hl-listo .hl-vidrio::after { animation: none; } }
