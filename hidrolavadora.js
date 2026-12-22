@@ -32,7 +32,7 @@
     var r = p.resenasResumen;
     return '<section class="hl-heroe" data-sec="heroe:video-fondo" aria-labelledby="hl-h1">' +
       '<a class="hl-nota" href="#resenas"><span class="hl-estr" aria-hidden="true">' + ESTRELLA + ESTRELLA + ESTRELLA + ESTRELLA + ESTRELLA + '</span>' +
-        '<span><b>' + r.nota.toFixed(1).replace('.', ',') + '</b> · ' + r.total + ' calificaciones</span></a>' +
+        '<span><b>' + r.nota.toFixed(1).replace('.', ',') + '</b> · ' + r.total + ' calificaciones<small>en publicaciones con 4,8 o más</small></span></a>' +
       '<div class="hl-cine">' +
         '<figure class="hl-cine__cuadro">' +
           '<img src="img/hid-heroe.webp?v=1" alt="Un hombre lava su auto en la entrada de la casa con la hidrolavadora inalámbrica y un balde de agua" width="1024" height="1536" fetchpriority="high">' +

@@ -38,6 +38,7 @@ body.p-hidrolavadora #prod { background: var(--hl-fondo); }
 .hl-heroe { position: relative; background: var(--hl-fondo); }
 .hl-nota { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 16px; text-decoration: none;
   color: var(--hl-tinta); font-size: 15px; }
+.hl-nota small { display: block; font-size: 12px; line-height: 1.3; opacity: .85; }
 .hl-estr { display: inline-flex; gap: 1px; }
 .hl-estr svg { width: 18px; height: 18px; fill: var(--estrella); stroke: none; }
 .hl-cine { position: relative; overflow: hidden; isolation: isolate; background: var(--hl-tinta); }
