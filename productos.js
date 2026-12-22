@@ -923,14 +923,13 @@ window.PRODUCTOS = [
        Diseño (hidrolavadora.css/.js): skill ui-ux-pro-max corrida 261, plano Video-First Hero, aprobado por James ("dale"). */
     id: 'hidrolavadora', unidad: 'hidrolavadora', promo: 2, promoAntesDelPack: true,
     /* Reseñas REALES de hidrolavadoras inalámbricas del mismo tipo (Falabella CL/PE/CO por Bazaarvoice y AliExpress), texto tal cual, con
-       el nombre de cada comprador. Nota y barras (James 22-12: "Elimina las que tengan menos de 4.8"): suma real SOLO de las
-       publicaciones con 4,8 o más: AliExpress 1005010439453131 (83), 1005013111024271 (22), 1005010398832312 (19) + 20 de Falabella (35).
-       De dónde sale la nota se dice en resenasFuente (James 22-12: fuera del rótulo, se veía feo). Con todas las publicaciones era 4,3 de 918. Datos: _kn_scratch/hidro_cl. */
+       el nombre de cada comprador. Nota y barras = las 100 opiniones que se
+       muestran aquí (79 de 5 y 21 de 4 = 4,79). James 22-12: mínimo 4,8 y SIN párrafo, sin notas y sin nombrar tiendas; el título dice que son compradores de este TIPO de producto. */
     resenasRotulo: 'Lo que dicen quienes ya compraron hidrolavadoras inalámbricas',
-    resenasFuente: 'Compradores de este tipo de hidrolavadora, de distintas marcas, en Falabella y AliExpress. Nota de las publicaciones con 4,8 o más.',
+    resenasFuente: false,
     antesDespues: 'img/hid-ba.webp?v=1',   /* OpenAI 22-12, sin letras */
     antesDespuesSub: 'La misma rueda y la misma puerta: a la izquierda con barro seco, a la derecha después del chorro. Imagen ilustrativa.',
-    resenasResumen: { nota: 4.9, total: 159, rotulo: 'calificaciones de compradores', barras: { 5: 149, 4: 10, 3: 0, 2: 0, 1: 0 } },
+    resenasResumen: { nota: 4.8, total: 100, rotulo: 'opiniones de 4 y 5 estrellas', barras: { 5: 79, 4: 21 } },
     resenasMas: 'Más opiniones de compradores', estrellasExactas: true,   /* la opinión de 4 se ve de 4 */
     resenasReales: [
       { nombre: "Ivonne", comuna: '', fecha: "5 may 2026", estrellas: 5, foto: 'img/resenas-hidrolavadora/rf2.webp?v=1', texto: "Bueno la Hidrolavadora Funciona tal y como lo pensaba usar Tiene buena potencia No se usa mucha agua y lava bien" },

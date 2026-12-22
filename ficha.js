@@ -508,7 +508,7 @@
     /* p.resenasRotulo (desengrasante, 03-10): cuando las reseñas reales son del mismo TIPO de producto y no del mismo,
        el rótulo lo dice tal cual en vez de "este mismo producto" */
     + '<h2 class="rev-title">' + (p.resenasRotulo || (reales ? 'Opiniones del producto' : 'Experiencias reales')) + ' <span class="stars">★★★★★</span></h2>'
-    + (p.resenasRotulo ? '<p class="rev-fuente">' + (p.resenasFuente || 'Opiniones reales de compradores de espuma antigrasa, tal como las escribieron.') + '</p>'  /* 06-10: cada producto trae su texto (ampolleta) */
+    + (p.resenasFuente === false ? '' : p.resenasRotulo ? '<p class="rev-fuente">' + (p.resenasFuente || 'Opiniones reales de compradores de espuma antigrasa, tal como las escribieron.') + '</p>'  /* 06-10: cada producto trae su texto (ampolleta) */
       : (reales ? '<p class="rev-fuente">Opiniones de compradores de este mismo producto, tal como las escribieron.</p>' : ''))
     + '<div class="rev-score"><span class="big">' + prom.toFixed(1) + '</span>'
     + '<span class="cnt">' + cuentaTxt + '</span></div>'
