@@ -929,7 +929,7 @@ window.PRODUCTOS = [
     resenasFuente: false,
     antesDespues: 'img/hid-ba.webp?v=1',   /* OpenAI 22-12, sin letras */
     antesDespuesSub: 'La misma rueda y la misma puerta: a la izquierda con barro seco, a la derecha después del chorro. Imagen ilustrativa.',
-    resenasResumen: { nota: 4.8, total: 100, rotulo: 'opiniones de 4 y 5 estrellas', barras: { 5: 79, 4: 21 } },
+    resenasResumen: { nota: 4.8, total: 100, rotulo: 'opiniones', barras: { 5: 79, 4: 21 } },
     resenasMas: 'Más opiniones de compradores', estrellasExactas: true,   /* la opinión de 4 se ve de 4 */
     resenasReales: [
       { nombre: "Ivonne", comuna: '', fecha: "5 may 2026", estrellas: 5, foto: 'img/resenas-hidrolavadora/rf2.webp?v=1', texto: "Bueno la Hidrolavadora Funciona tal y como lo pensaba usar Tiene buena potencia No se usa mucha agua y lava bien" },
