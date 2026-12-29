@@ -79,6 +79,12 @@
 
   function pintar(cat) {
     var todos = (window.PRODUCTOS || []).filter(aprobados);
+    /* 28-12 James ("los productos nuevos que se venden no aparecen en el inicio"): la portada va en el
+       orden de ventas reales del panel (window.ORDEN_INICIO, en productos.js). Lo que no está en esa
+       lista se pinta después, en el orden del catálogo, como siempre. */
+    var ord = window.ORDEN_INICIO || [];
+    todos = todos.map(function (p, i) { var k = ord.indexOf(p.id); return { p: p, k: k < 0 ? ord.length + i : k }; })
+      .sort(function (a, b) { return a.k - b.k; }).map(function (x) { return x.p; });
     var lista = cat && cat !== 'Todos'
       ? todos.filter(function (p) { return p.categoria === cat; })
       : todos;

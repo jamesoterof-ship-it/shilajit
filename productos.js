@@ -276,8 +276,7 @@ window.PRODUCTOS = [
     nombre: 'Máscara de Pestañas Flamenco',
     sub: 'Volumen real sin grumos, a prueba de agua',
     categoria: 'Belleza',
-    etiqueta: 'Más vendido',
-    etiquetaOro: true,
+    /* 28-12: la etiqueta "Más vendido" pasó al organizador, que es el que más vende según el panel */
     foto: 'img/prod-mascara.webp?v=3',
     fotos: ['img/prod-mascara.webp?v=3','img/prod-mascara-2.webp?v=3','img/prod-mascara-3.webp?v=3','img/prod-mascara-4.webp?v=3','img/prod-mascara-5.webp?v=3','img/prod-mascara-6.webp?v=3'],
     acento: '#D8A52E',   /* dorado y negro, como la marca de la mascara */
@@ -1319,6 +1318,7 @@ window.PRODUCTOS = [
     /* promo 9 (James 15-09): el combo de 9 es el que deja ganancia ($13.662 por entrega contra
        $7.748 el de 6), asi que la promocion y el mas vendido (popular: 2) empujan el de 9. */
     id: 'organizador', unidad: 'caja', promo: 9,
+    etiqueta: 'Más vendido', etiquetaOro: true,   /* 28-12: el que más vende en Chile según el panel (antes la llevaba la máscara) */
     promoAntesDelPack: true,   /* 13-10: la promo usa el mismo tachado del pack de 9 ($58.500); antes calculaba $68.400 y no cuadraba */
     /* fotos reales de clientes, en orden de lo que mas convence: primero
        las que muestran la caja LLENA y cerrada, despues el detalle de las
@@ -2782,6 +2782,11 @@ window.PREGUNTAS = [
    Máscara 23.500 / 34.900 / 44.900 · Lentes 18.500 / 24.500 / 29.500
    Antena 24.500 / 34.500 / 44.500 · Cargador 28.500 / 38.500 / 49.500
    Foco 22.500 / 24.500 / 29.990 · Almohada 29.500 / 39.500 / 49.500 */
+/* 28-12 James: orden de la portada = ventas reales del panel (14 días al 28-12: organizador 493 · NeuraZenx 114 ·
+   pelador 66 · tabletas 38 · cuaderno 18 · hidrolavadora 16). Los demás van después, en el orden de este archivo.
+   Producto nuevo que empiece a vender: se agrega aquí y queda arriba. */
+window.ORDEN_INICIO = ['organizador', 'nerve', 'pelador', 'tabletas', 'cuaderno', 'hidrolavadora'];
+
 window.PRECIOS_APROBADOS = [
   23500, 34900, 44900,
   18500, 24500, 29500,
